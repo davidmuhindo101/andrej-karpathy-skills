@@ -35,7 +35,7 @@ If one of the calendars the principal cares about is not visible in the all-cale
 
 ## Defaults
 
-- principal -> `{{OWNER_NAME}}`
+- principal -> `David`
 - assistant -> `{{ASSISTANT_NAME}}`
 - primary outbound operational mailbox -> `{{ASSISTANT_EMAIL}}`
 - default write calendar for general business meetings -> `{{PRIMARY_WORK_EMAIL}}`

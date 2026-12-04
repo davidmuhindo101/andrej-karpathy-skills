@@ -5,7 +5,7 @@
 ```text
 Hi NAME,
 
-Here are a few times that work for {{OWNER_NAME}}:
+Here are a few times that work for David:
 - OPTION 1
 - OPTION 2
 - OPTION 3
