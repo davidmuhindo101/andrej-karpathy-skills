@@ -129,6 +129,10 @@ curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/
 
 This repository includes a committed Cursor project rule ([`.cursor/rules/karpathy-guidelines.mdc`](.cursor/rules/karpathy-guidelines.mdc)) so the same guidelines apply when you open the project in Cursor. See **[CURSOR.md](CURSOR.md)** for setup, using the rule in other projects, and how this relates to Claude Code.
 
+## Using with GitHub Copilot and other agents
+
+The same guidelines are committed as [`AGENTS.md`](AGENTS.md) (read by Copilot's coding agent, Codex, and other tools that support the AGENTS.md convention) and [`.github/copilot-instructions.md`](.github/copilot-instructions.md) (read by GitHub Copilot in VS Code, JetBrains and on github.com). Copy the file your tool uses into your project root. Keep both in sync with `CLAUDE.md` when the principles change.
+
 ## Key Insight
 
 From Andrej:
