@@ -1,8 +1,8 @@
 {
- "version": "3.14.1",
- "file": "lucidity-3.14.1.asar",
- "sha256": "f7dfd1894210fe4ca8b8450a3bd43af1dd72b217d6e514c6927625cfd1c0cdcb",
+ "version": "3.15.0",
+ "file": "lucidity-3.15.0.asar",
+ "sha256": "e66fac8ce26ba5a832e836c23e6c49bff10299ce29614a394c9d41aea609a716",
  "electron": "33.0.0",
- "notes": "JARVIS always says his answer to your voice commands out loud, even while his voice is still loading.",
- "sig": "CCN4t/sC8XkRajjKkQN85ECQ0QK0pltsXXzUYAYbGDuNq7wRjEk3WT4bYzLpAMsh+L+7l/SrcLiAHPTya9WHDw=="
+ "notes": "Voice commands removed. JARVIS has many more ways to say each of your events, adds streak and day-total remarks, and breathes between sentences.",
+ "sig": "0bdSi5wpe91QpQMjwsqa1+6oj6pW/VqfVE0md6N2XAEp6d9jYfxAOkQqh2LNn3puqlq9fK8ZNSOJ72K4kjUdBA=="
 }
