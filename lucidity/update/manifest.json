@@ -1,8 +1,8 @@
 {
- "version": "3.16.0",
- "file": "lucidity-3.16.0.asar",
- "sha256": "0ba61eb3d59d0486298185c7d62610b8879c1d3122235ac1af8db5bd3c7539d5",
+ "version": "3.17.0",
+ "file": "lucidity-3.17.0.asar",
+ "sha256": "da7f9eee1246fb66ae1d1c86a79a59563640ee6db883882dc37ae57477b233ec",
  "electron": "33.0.0",
- "notes": "Faster: backgrounds render at a quarter of the pixels on Retina and at lower frame rates, and a forced High graphics setting on a low-end GPU drops to Auto once. Removed the API-key data feeds and the Twelve Data card that only worked inside Claude.",
- "sig": "j026aA4/DDvxDM7JzW7bYAaFq+gPckOYWfmGNVXFXeOCk9entJUcOuBanhy0qQ44zI2G2e2ySyL3fymI1F/PDA=="
+ "notes": "New app icon. Six new themes (Obsidian, Arctic, Emerald, Crimson, Ocean, Retro Floor), and every chart now follows the theme. Fixed JARVIS not announcing fills.",
+ "sig": "HS5ByfbObJm9idjs+1O3zxzFyzP2N4HNFXwHtU9J9bJH9/M6sTbWKR4IAPu+p1UON8YMZmAdowzRiBDOaJtIDw=="
 }
