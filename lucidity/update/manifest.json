@@ -1,8 +1,8 @@
 {
- "version": "3.12.1",
- "file": "lucidity-3.12.1.asar",
- "sha256": "23360deb62cc89cd2407c9bceef2127fa1e6c26b8115c76d97d01d919c822300",
+ "version": "3.12.2",
+ "file": "lucidity-3.12.2.asar",
+ "sha256": "0f97df7c24e179ed3115dcf72dc9855522e116f04f07b45c511280c6b8818732",
  "electron": "33.0.0",
- "notes": "3.12.1: Replay button on the chart toolbar; the JARVIS voice now speaks replay entries and results",
- "sig": "tieYFoaSJB8L9M32l3ouU7FeC5snq7vthM3hXRglJ9XGATNAW6jv/T5IketfV8Tlq4rA06nl/NbGWNVgPKCfDg=="
+ "notes": "3.12.2: JARVIS speaks only your setups (FVG + OB + sweep + IFVG zones and sweeps) plus your own trades, alerts and risk. Replay button, voice in replays.",
+ "sig": "U19Y45BZOURPvp129twrPUZsEe6FmDwA1aLFAGOPCttrGCjJJE5R4f7Xyo4rbyV0uCJ8gIlAJy9/nDymyLhDBA=="
 }
