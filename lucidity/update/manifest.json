@@ -1,8 +1,8 @@
 {
- "version": "3.19.0",
- "file": "lucidity-3.19.0.asar",
- "sha256": "258993e4126315b3981d36f815078a541cde3bb96ac357a8df85632ef6645800",
+ "version": "3.20.0",
+ "file": "lucidity-3.20.0.asar",
+ "sha256": "22d8e1a8954499d9f5d32e17e2123ae0ed90823813855b01858ec3181110e02e",
  "electron": "33.0.0",
- "notes": "JARVIS voice polish: common lines play instantly (rendered ahead, kept across restarts), trader-style prices, even loudness, clean starts and ends, trading terms said in full, firmer risk warnings, one chirp per burst, interrupted lines fade out.",
- "sig": "EgVdtuFdkzUngABbcelvtZ7h9s54pWPwjGWozpBaFkt5U0DroYL1C3y8sFF1u1+kBl/JlcHDLUCw4KFcWXTaDA=="
+ "notes": "Fixes from the audit: crash logging and auto-reload, the companion page ships with updates, reversals get their own stop and target with fees split per leg, setup radar alerts fire once per swing, Screener and Plan hidden in the Mac app, year heatmap by trading day, Space view prices, sound off silences chimes, meme leftovers removed, Trade tab redraws less, out-of-date text fixed.",
+ "sig": "7qrirz59LuceLW8Kk0dSzvBM+uq4dCkjqvujlm+z78z5CIh3XgzI1BCJxibdxm5FoU3fj8hcehnz93MI106iDQ=="
 }
