@@ -1,8 +1,8 @@
 {
- "version": "3.13.1",
- "file": "lucidity-3.13.1.asar",
- "sha256": "d4b6cda8e4178c1fd5ac3220594588fd28f9c3b82ebcb2422c296cf90c8317a2",
+ "version": "3.14.0",
+ "file": "lucidity-3.14.0.asar",
+ "sha256": "a0a4fde2aaaa482ec3c49d35a77c0add90e37101450eaa2ce3036f297a31bf93",
  "electron": "33.0.0",
- "notes": "3.13.1: one voice only (JARVIS neural voice, no Mac voice fallback, pack clips off). Voice commands hear you much better: larger speech model, auto gain and silence trimming, and close-enough words still count.",
- "sig": "5rWPJafKEfMSkd1eRpL4ZTVeepeUKGyO8O3egdbBvCikj55S8oAJPFmTv3PTlUInxV45ZJExcrpmGrEDaTEuDw=="
+ "notes": "Voice commands: stronger speech model (Whisper small), a status line beside the mic that shows every step, background preload. JARVIS voice uses the full-quality model.",
+ "sig": "Qs+m15D1LQgmCZoNTjnNKWiuu4S4Dui3D4Jsh80reAj/fvD6UELzgVz+sg9oGnunvbUSCE9eruBqwx1VeyzwAQ=="
 }
