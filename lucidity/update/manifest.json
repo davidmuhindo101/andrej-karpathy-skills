@@ -1,8 +1,8 @@
 {
- "version": "3.10.0",
- "file": "lucidity-3.10.0.asar",
- "sha256": "89f5408d22e0aa55ea90306ad8800b8820e4d91d64c7fc5ccbb294bdc5041f76",
+ "version": "3.11.0",
+ "file": "lucidity-3.11.0.asar",
+ "sha256": "241471bbccc3761a77f15ef0d700e593e728f5ece4952907c81eb64fb25d76a6",
  "electron": "33.0.0",
- "notes": "3.10.0: prices re-anchor daily to the last real index closes (SIM tag on the chart), workspaces with presets, cleaner restart of the order book after a re-anchor",
- "sig": "Yitb3bl0kaW5Q1877pCuwGIey9EfV2EFBOscAqAigZP36zMtWDEwkCIF29lzhxhp6QFoqHN42KIoN9l8CHOcCg=="
+ "notes": "3.11.0: daily backups to iCloud Drive with restore on any Mac on your iCloud, plus 3.10 (real-close anchoring, workspaces) and 3.9 (Topstep and Apex modes, OCO, ATR trailing)",
+ "sig": "QyyO9Q6iJD72tLDVi0Alx5ATcMAkQ8I+dYpoolgrbN60BPLAIU/UCevgc3a2MTsDRI244PpQpi1/pmp5UhnoDQ=="
 }
