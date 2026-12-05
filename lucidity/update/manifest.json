@@ -1,8 +1,8 @@
 {
- "version": "3.4.0",
- "file": "lucidity-3.4.0.asar",
- "sha256": "9cded7b9d66a014195c702306b5835d30a115f8c0fa0d3fde8319b99ff50aa7a",
+ "version": "3.5.0",
+ "file": "lucidity-3.5.0.asar",
+ "sha256": "583b6bd66110475c3de2ccf4304eefb108caed55eb98a9fa18d17eca4f85b8c7",
  "electron": "33.0.0",
- "notes": "Lucidity 3.4: spoken alerts. Your Mac's voice calls out sweeps, CCC closes, fills, results with R, breakeven stops, R milestones, price nearing liquidity, alerts, risk rules, news and session opens. Settings > Spoken alerts.",
- "sig": "s6tRpIDpSOW1ESXcxsSopgtuhsyT6Fg+m0tXCjTWCoY7t4S7thjHCWJKLHOXdz7RqKe+uF3cUtLV7gO+j8t0DA=="
+ "notes": "Lucidity 3.5: JARVIS-style butler voice (British, HUD chirp, calls you Sir; switch in Settings > Spoken alerts). Confluence zones for your stack: FVG + order block + liquidity sweep + IFVG, 3 of 4 at one price, shaded on the chart, spoken and notified.",
+ "sig": "ECNHyMcsDx18sWAn2d3j3g/OG4Gw91byn9ovEMkiBzAlG8bKYt6LviitTuriYldzc+scu9NcUvmkID6p01jHBg=="
 }
