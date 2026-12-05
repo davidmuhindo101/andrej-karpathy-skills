@@ -1,8 +1,8 @@
 {
- "version": "3.8.0",
- "file": "lucidity-3.8.0.asar",
- "sha256": "3de44cf2d0e4407b0f46cd2e4529eee396a701eab4a541cb7f4c6496140a12a3",
+ "version": "3.9.0",
+ "file": "lucidity-3.9.0.asar",
+ "sha256": "754858296e0be4b7b54d63033e51598ea418eb55d64ada4bdf193bfc8a7dff99",
  "electron": "33.0.0",
- "notes": "Setup radar now finds early reads. SMT divergence (ES, NQ, YM) spoken and on the radar. Auto journal: tags, a review and a chart snapshot on every trade. Weekly report on Fridays after the close and on Stats.",
- "sig": "t4mdGykRg7h1rG/nQx0JhTa0Dn9ZbcJkJHHgkZBhxaqTZMVM8u3Mmv1OCoK8qOsrw8WB0QtiCaL+KjSVRExGCg=="
+ "notes": "3.9.0: Topstep and Apex 50K challenge modes with pass/fail tracking, OCO breakout orders, ATR trailing stops",
+ "sig": "VcYhlAD2mC3BibUSn+pqyj0ZCyImLyRAwX7lh5FQpnY9AhDF716KYT2uIf31LgIImUmsdtoZienap72YN0CfCA=="
 }
