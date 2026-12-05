@@ -1,0 +1,8 @@
+{
+ "version": "3.3.0",
+ "file": "lucidity-3.3.0.asar",
+ "sha256": "c399ad70fb2a43a93d0f5c8837dc6005ece9c60189bed5c8962ef7d6e9e05a46",
+ "electron": "33.0.0",
+ "notes": "Lucidity 3.3: automatic updates (Settings > Updates and the menu bar), AI features that needed an API key removed.",
+ "sig": "C/Aih8GyVgv82z0U6Np8XpvXSEqh4r2TiABDcU+mvb3642wBsHD+ffba1jOm0N2Ld8lKzivieO4XkQsoZSnfBg=="
+}
