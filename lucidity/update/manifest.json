@@ -1,8 +1,8 @@
 {
- "version": "3.5.0",
- "file": "lucidity-3.5.0.asar",
- "sha256": "583b6bd66110475c3de2ccf4304eefb108caed55eb98a9fa18d17eca4f85b8c7",
+ "version": "3.6.0",
+ "file": "lucidity-3.6.0.asar",
+ "sha256": "833da58508e3a66d919d63f6eaae9437470ae895889ab46365b99c2b1c5cff06",
  "electron": "33.0.0",
- "notes": "Lucidity 3.5: JARVIS-style butler voice (British, HUD chirp, calls you Sir; switch in Settings > Spoken alerts). Confluence zones for your stack: FVG + order block + liquidity sweep + IFVG, 3 of 4 at one price, shaded on the chart, spoken and notified.",
- "sig": "ECNHyMcsDx18sWAn2d3j3g/OG4Gw91byn9ovEMkiBzAlG8bKYt6LviitTuriYldzc+scu9NcUvmkID6p01jHBg=="
+ "notes": "Lucidity 3.6: real order flow. Footprint (bid x ask per price, imbalances, POC, delta), volume profile with POC and value area, delta and cumulative delta, a heat map of the actual resting order book, and big-trade bubbles, all built from the simulated exchange's own trades (the old random-number versions are gone).",
+ "sig": "8pfYk+fSMzTBoV6P0zSJUajINNkMCKSN0n/7WBg3Ss+ynEDGHR9wNX/LaIUbfb5rH0lLEU//MJPgr0EDjxtICA=="
 }
