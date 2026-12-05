@@ -1,8 +1,8 @@
 {
- "version": "3.12.2",
- "file": "lucidity-3.12.2.asar",
- "sha256": "0f97df7c24e179ed3115dcf72dc9855522e116f04f07b45c511280c6b8818732",
+ "version": "3.13.0",
+ "file": "lucidity-3.13.0.asar",
+ "sha256": "e17af622315269ef79d3dc303f90ab90a152fa939fbdce6290078625928208dd",
  "electron": "33.0.0",
- "notes": "3.12.2: JARVIS speaks only your setups (FVG + OB + sweep + IFVG zones and sweeps) plus your own trades, alerts and risk. Replay button, voice in replays.",
- "sig": "U19Y45BZOURPvp129twrPUZsEe6FmDwA1aLFAGOPCttrGCjJJE5R4f7Xyo4rbyV0uCJ8gIlAJy9/nDymyLhDBA=="
+ "notes": "3.13.0: talk to JARVIS. Hold J (or click the mic, bottom left) and say a command: buy two, sell one, flatten, break even, P and L, room, radar, mute, replay. Orders need you to say confirm. Speech is recognised on your Mac.",
+ "sig": "KLUHEazDIoABpuk2dGg2AbjoJ7zQpzgJO9nZRAjJdl4CdZLT34ClVekcW2jutWhBdVu9vE8Ub/BwLTOH9t+hDQ=="
 }
