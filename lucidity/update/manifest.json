@@ -1,8 +1,8 @@
 {
- "version": "3.13.0",
- "file": "lucidity-3.13.0.asar",
- "sha256": "e17af622315269ef79d3dc303f90ab90a152fa939fbdce6290078625928208dd",
+ "version": "3.13.1",
+ "file": "lucidity-3.13.1.asar",
+ "sha256": "d4b6cda8e4178c1fd5ac3220594588fd28f9c3b82ebcb2422c296cf90c8317a2",
  "electron": "33.0.0",
- "notes": "3.13.0: talk to JARVIS. Hold J (or click the mic, bottom left) and say a command: buy two, sell one, flatten, break even, P and L, room, radar, mute, replay. Orders need you to say confirm. Speech is recognised on your Mac.",
- "sig": "KLUHEazDIoABpuk2dGg2AbjoJ7zQpzgJO9nZRAjJdl4CdZLT34ClVekcW2jutWhBdVu9vE8Ub/BwLTOH9t+hDQ=="
+ "notes": "3.13.1: one voice only (JARVIS neural voice, no Mac voice fallback, pack clips off). Voice commands hear you much better: larger speech model, auto gain and silence trimming, and close-enough words still count.",
+ "sig": "5rWPJafKEfMSkd1eRpL4ZTVeepeUKGyO8O3egdbBvCikj55S8oAJPFmTv3PTlUInxV45ZJExcrpmGrEDaTEuDw=="
 }
