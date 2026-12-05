@@ -1,8 +1,8 @@
 {
- "version": "3.6.0",
- "file": "lucidity-3.6.0.asar",
- "sha256": "833da58508e3a66d919d63f6eaae9437470ae895889ab46365b99c2b1c5cff06",
+ "version": "3.7.0",
+ "file": "lucidity-3.7.0.asar",
+ "sha256": "91bb703b1d3f68b5d83bfe8d61755800394996d61d913d291e215bca11151dc0",
  "electron": "33.0.0",
- "notes": "Lucidity 3.6: real order flow. Footprint (bid x ask per price, imbalances, POC, delta), volume profile with POC and value area, delta and cumulative delta, a heat map of the actual resting order book, and big-trade bubbles, all built from the simulated exchange's own trades (the old random-number versions are gone).",
- "sig": "8pfYk+fSMzTBoV6P0zSJUajINNkMCKSN0n/7WBg3Ss+ynEDGHR9wNX/LaIUbfb5rH0lLEU//MJPgr0EDjxtICA=="
+ "notes": "JARVIS-style neural voice (runs on your Mac, no key) for spoken alerts. Voice packs: load a pack folder in Settings > Spoken alerts; clips play on fills, targets, stops, alerts, loss limit, updates. Packs stay on your Mac.",
+ "sig": "deTWnIe4Oqf9w3zAF0xKV3hN+3MMMcSu3uhRsckpkSLJQOqP+xEjsJ7XVdvZ3yul+ZdqZXQmv7OmJUNcLABICA=="
 }
