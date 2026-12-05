@@ -1,8 +1,8 @@
 {
- "version": "3.3.0",
- "file": "lucidity-3.3.0.asar",
- "sha256": "c399ad70fb2a43a93d0f5c8837dc6005ece9c60189bed5c8962ef7d6e9e05a46",
+ "version": "3.4.0",
+ "file": "lucidity-3.4.0.asar",
+ "sha256": "9cded7b9d66a014195c702306b5835d30a115f8c0fa0d3fde8319b99ff50aa7a",
  "electron": "33.0.0",
- "notes": "Lucidity 3.3: automatic updates (Settings > Updates and the menu bar), AI features that needed an API key removed.",
- "sig": "C/Aih8GyVgv82z0U6Np8XpvXSEqh4r2TiABDcU+mvb3642wBsHD+ffba1jOm0N2Ld8lKzivieO4XkQsoZSnfBg=="
+ "notes": "Lucidity 3.4: spoken alerts. Your Mac's voice calls out sweeps, CCC closes, fills, results with R, breakeven stops, R milestones, price nearing liquidity, alerts, risk rules, news and session opens. Settings > Spoken alerts.",
+ "sig": "s6tRpIDpSOW1ESXcxsSopgtuhsyT6Fg+m0tXCjTWCoY7t4S7thjHCWJKLHOXdz7RqKe+uF3cUtLV7gO+j8t0DA=="
 }
