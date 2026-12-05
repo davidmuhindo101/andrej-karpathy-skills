@@ -1,8 +1,8 @@
 {
- "version": "3.17.0",
- "file": "lucidity-3.17.0.asar",
- "sha256": "da7f9eee1246fb66ae1d1c86a79a59563640ee6db883882dc37ae57477b233ec",
+ "version": "3.18.0",
+ "file": "lucidity-3.18.0.asar",
+ "sha256": "3b510aa49464ca12810e19bdde4c1f6ad9f83427b8cf0143f6fcff87439f4650",
  "electron": "33.0.0",
- "notes": "New app icon. Six new themes (Obsidian, Arctic, Emerald, Crimson, Ocean, Retro Floor), and every chart now follows the theme. Fixed JARVIS not announcing fills.",
- "sig": "HS5ByfbObJm9idjs+1O3zxzFyzP2N4HNFXwHtU9J9bJH9/M6sTbWKR4IAPu+p1UON8YMZmAdowzRiBDOaJtIDw=="
+ "notes": "Professional Light theme. Weekly challenges. XP only for trades with a stop (no farming). Analytics by entry order type. One backup card, clearer sound cards, inbox Clear all, theme swatches fixed.",
+ "sig": "C9fRPQGlXFk5YxmoEyHllRSxAOc02i6D8bgYWOFGUjfYAnZDy5ukPxQk+c+MZMZYktIxz+6sn1/3N+LMnbYuDA=="
 }
