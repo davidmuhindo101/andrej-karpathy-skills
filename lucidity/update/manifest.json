@@ -1,8 +1,8 @@
 {
- "version": "3.14.0",
- "file": "lucidity-3.14.0.asar",
- "sha256": "a0a4fde2aaaa482ec3c49d35a77c0add90e37101450eaa2ce3036f297a31bf93",
+ "version": "3.14.1",
+ "file": "lucidity-3.14.1.asar",
+ "sha256": "f7dfd1894210fe4ca8b8450a3bd43af1dd72b217d6e514c6927625cfd1c0cdcb",
  "electron": "33.0.0",
- "notes": "Voice commands: stronger speech model (Whisper small), a status line beside the mic that shows every step, background preload. JARVIS voice uses the full-quality model.",
- "sig": "Qs+m15D1LQgmCZoNTjnNKWiuu4S4Dui3D4Jsh80reAj/fvD6UELzgVz+sg9oGnunvbUSCE9eruBqwx1VeyzwAQ=="
+ "notes": "JARVIS always says his answer to your voice commands out loud, even while his voice is still loading.",
+ "sig": "CCN4t/sC8XkRajjKkQN85ECQ0QK0pltsXXzUYAYbGDuNq7wRjEk3WT4bYzLpAMsh+L+7l/SrcLiAHPTya9WHDw=="
 }
