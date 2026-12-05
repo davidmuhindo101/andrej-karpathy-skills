@@ -1,8 +1,8 @@
 {
- "version": "3.9.0",
- "file": "lucidity-3.9.0.asar",
- "sha256": "754858296e0be4b7b54d63033e51598ea418eb55d64ada4bdf193bfc8a7dff99",
+ "version": "3.10.0",
+ "file": "lucidity-3.10.0.asar",
+ "sha256": "89f5408d22e0aa55ea90306ad8800b8820e4d91d64c7fc5ccbb294bdc5041f76",
  "electron": "33.0.0",
- "notes": "3.9.0: Topstep and Apex 50K challenge modes with pass/fail tracking, OCO breakout orders, ATR trailing stops",
- "sig": "VcYhlAD2mC3BibUSn+pqyj0ZCyImLyRAwX7lh5FQpnY9AhDF716KYT2uIf31LgIImUmsdtoZienap72YN0CfCA=="
+ "notes": "3.10.0: prices re-anchor daily to the last real index closes (SIM tag on the chart), workspaces with presets, cleaner restart of the order book after a re-anchor",
+ "sig": "Yitb3bl0kaW5Q1877pCuwGIey9EfV2EFBOscAqAigZP36zMtWDEwkCIF29lzhxhp6QFoqHN42KIoN9l8CHOcCg=="
 }
