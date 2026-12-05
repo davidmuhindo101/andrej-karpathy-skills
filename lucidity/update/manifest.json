@@ -1,8 +1,8 @@
 {
- "version": "3.18.1",
- "file": "lucidity-3.18.1.asar",
- "sha256": "60e88197c7c2e5f7ee4eda9dbb15bac5bcc090bbef9ce3567b7dca262539da0d",
+ "version": "3.18.2",
+ "file": "lucidity-3.18.2.asar",
+ "sha256": "d1dfa2bce9566c8373ff80eac9312c5b5636d30dc496924b447d7ec709c231ae",
  "electron": "33.0.0",
- "notes": "Startup fix: removes the runtime Dock icon change.",
- "sig": "VKD7q+02J7SoYbfAmmOU1n+5Q4aWWngw+z9bn+Z3QmU7ZhAZ64Sqf9Hv4Gl7v1/AI2c0Xt7yipBjoPbmmtHnCQ=="
+ "notes": "Fixes: Restore, Erase and backup imports now stick; spoken alerts fall back to the Mac voice if the neural voice can't load; 5-minute flatten warning at 4:40 PM ET; chart axis, grid and labels follow the theme.",
+ "sig": "RlU8koM/4pMJqZaGzDT1ZHlY2S9dJm2U/muAXm5y55H/NOQvvDoRoTh90lJTME33xXBhcrRzm+A8BVwKgRb8CA=="
 }
