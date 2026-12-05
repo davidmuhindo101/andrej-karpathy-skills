@@ -1,8 +1,8 @@
 {
- "version": "3.18.0",
- "file": "lucidity-3.18.0.asar",
- "sha256": "3b510aa49464ca12810e19bdde4c1f6ad9f83427b8cf0143f6fcff87439f4650",
+ "version": "3.18.1",
+ "file": "lucidity-3.18.1.asar",
+ "sha256": "60e88197c7c2e5f7ee4eda9dbb15bac5bcc090bbef9ce3567b7dca262539da0d",
  "electron": "33.0.0",
- "notes": "Professional Light theme. Weekly challenges. XP only for trades with a stop (no farming). Analytics by entry order type. One backup card, clearer sound cards, inbox Clear all, theme swatches fixed.",
- "sig": "C9fRPQGlXFk5YxmoEyHllRSxAOc02i6D8bgYWOFGUjfYAnZDy5ukPxQk+c+MZMZYktIxz+6sn1/3N+LMnbYuDA=="
+ "notes": "Startup fix: removes the runtime Dock icon change.",
+ "sig": "VKD7q+02J7SoYbfAmmOU1n+5Q4aWWngw+z9bn+Z3QmU7ZhAZ64Sqf9Hv4Gl7v1/AI2c0Xt7yipBjoPbmmtHnCQ=="
 }
