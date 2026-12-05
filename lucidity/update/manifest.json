@@ -1,8 +1,8 @@
 {
- "version": "3.18.2",
- "file": "lucidity-3.18.2.asar",
- "sha256": "d1dfa2bce9566c8373ff80eac9312c5b5636d30dc496924b447d7ec709c231ae",
+ "version": "3.19.0",
+ "file": "lucidity-3.19.0.asar",
+ "sha256": "258993e4126315b3981d36f815078a541cde3bb96ac357a8df85632ef6645800",
  "electron": "33.0.0",
- "notes": "Fixes: Restore, Erase and backup imports now stick; spoken alerts fall back to the Mac voice if the neural voice can't load; 5-minute flatten warning at 4:40 PM ET; chart axis, grid and labels follow the theme.",
- "sig": "RlU8koM/4pMJqZaGzDT1ZHlY2S9dJm2U/muAXm5y55H/NOQvvDoRoTh90lJTME33xXBhcrRzm+A8BVwKgRb8CA=="
+ "notes": "JARVIS voice polish: common lines play instantly (rendered ahead, kept across restarts), trader-style prices, even loudness, clean starts and ends, trading terms said in full, firmer risk warnings, one chirp per burst, interrupted lines fade out.",
+ "sig": "EgVdtuFdkzUngABbcelvtZ7h9s54pWPwjGWozpBaFkt5U0DroYL1C3y8sFF1u1+kBl/JlcHDLUCw4KFcWXTaDA=="
 }
