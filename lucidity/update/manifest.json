@@ -1,8 +1,8 @@
 {
- "version": "3.11.0",
- "file": "lucidity-3.11.0.asar",
- "sha256": "241471bbccc3761a77f15ef0d700e593e728f5ece4952907c81eb64fb25d76a6",
+ "version": "3.12.0",
+ "file": "lucidity-3.12.0.asar",
+ "sha256": "ebdf36f448a648f65dee769a27cc0b77e98fa5959904c9c26e414bb3bd014cc5",
  "electron": "33.0.0",
- "notes": "3.11.0: daily backups to iCloud Drive with restore on any Mac on your iCloud, plus 3.10 (real-close anchoring, workspaces) and 3.9 (Topstep and Apex modes, OCO, ATR trailing)",
- "sig": "QyyO9Q6iJD72tLDVi0Alx5ATcMAkQ8I+dYpoolgrbN60BPLAIU/UCevgc3a2MTsDRI244PpQpi1/pmp5UhnoDQ=="
+ "notes": "3.12.0: iPhone companion (Settings: see your account, positions, radar and alerts on your iPhone over Wi-Fi, and flatten from it), daily iCloud Drive backups, real-close anchoring, workspaces, Topstep and Apex modes, OCO and ATR trailing",
+ "sig": "zM8D0JPd2+tP0AMuSoo3vWZAgMZz3gd5DLAuM6N2nBZpcMKTxULI3bYY/sEWU0bJ79sd/MnQQDaCL1hU2eQFBw=="
 }
