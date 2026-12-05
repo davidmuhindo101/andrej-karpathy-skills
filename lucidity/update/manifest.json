@@ -1,8 +1,8 @@
 {
- "version": "3.15.0",
- "file": "lucidity-3.15.0.asar",
- "sha256": "e66fac8ce26ba5a832e836c23e6c49bff10299ce29614a394c9d41aea609a716",
+ "version": "3.16.0",
+ "file": "lucidity-3.16.0.asar",
+ "sha256": "0ba61eb3d59d0486298185c7d62610b8879c1d3122235ac1af8db5bd3c7539d5",
  "electron": "33.0.0",
- "notes": "Voice commands removed. JARVIS has many more ways to say each of your events, adds streak and day-total remarks, and breathes between sentences.",
- "sig": "0bdSi5wpe91QpQMjwsqa1+6oj6pW/VqfVE0md6N2XAEp6d9jYfxAOkQqh2LNn3puqlq9fK8ZNSOJ72K4kjUdBA=="
+ "notes": "Faster: backgrounds render at a quarter of the pixels on Retina and at lower frame rates, and a forced High graphics setting on a low-end GPU drops to Auto once. Removed the API-key data feeds and the Twelve Data card that only worked inside Claude.",
+ "sig": "j026aA4/DDvxDM7JzW7bYAaFq+gPckOYWfmGNVXFXeOCk9entJUcOuBanhy0qQ44zI2G2e2ySyL3fymI1F/PDA=="
 }
