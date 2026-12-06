@@ -1,8 +1,8 @@
 {
- "version": "3.24.0",
- "file": "lucidity-3.24.0.asar",
- "sha256": "07255222515ab48cf7c6fe2ad3883dc838fea263db1aa3433983e365e4d4dd72",
+ "version": "3.23.0",
+ "file": "lucidity-3.23.0.asar",
+ "sha256": "2e551e91e2dbada75abd1cfe85a77325dd0195b43207dc17cfc9cf4902d9f220",
  "electron": "33.0.0",
- "notes": "Office: live P&L plaque, gold flash on wins, rain when you're down, market-hours time with open and close bells, saved room layouts with copy and paste",
- "sig": "o4XaVyKjP2Ot1gatqyo243AgM8uj+oZAaXGn4MvQwT/NFFKd62riEMR+W1TgT1JjxSJ48RcKrgHv05G8sEXUAQ=="
+ "notes": "Office: trophy count on the wall plaque, plaque corner or hidden, save a picture of your room",
+ "sig": "LwKjCPNbMb8QkUTLJOrl8LawCSvZ+OIjbR6jEgLc0XM/D1HQGjpm91ns/e5g7KCzeC9w34HVnnk7RsdAsAuwAg=="
 }
