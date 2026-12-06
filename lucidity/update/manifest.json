@@ -1,8 +1,8 @@
 {
- "version": "3.22.0",
- "file": "lucidity-3.22.0.asar",
- "sha256": "ee5ab68b3f3d7a076ebdb22375e7a99256358bb3771989bd91a160fa9ea73b19",
+ "version": "3.22.1",
+ "file": "lucidity-3.22.1.asar",
+ "sha256": "f557a5719582c74f431f58687cc4ec3360140960e4b4344710518e2cab2e3a96",
  "electron": "33.0.0",
- "notes": "3.22.0: New Office tab, a retro pixel penthouse 60 floors up. Walk around, decorate, customise your character, change time and weather. Walk to the L-desk to trade.",
- "sig": "JXlvn21eMAjxEh9WZACrPURfSDn89XT93wo98Ym8KTfQLRVB2ZZa9CV24fVATcH9NAyLW0vgArkRji5bjcEeDw=="
+ "notes": "3.22.1: Office Decorate tab: Move and Rotate (R key) any item, including the default ones.",
+ "sig": "Bz+S27h1Cz9UBisKh02dco3heaa3DvZ3EgicSP8d4MKI34m5B6OFKemHEREJNP8cJiEgzhgbyd+TNMeTPjpcBw=="
 }
