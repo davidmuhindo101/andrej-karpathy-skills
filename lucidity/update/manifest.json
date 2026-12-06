@@ -1,8 +1,8 @@
 {
- "version": "3.29.0",
- "file": "lucidity-3.29.0.asar",
- "sha256": "8ae2833e5910067f478818f40d21b3769b1a64996aab75bece0efaf4d4f0d473",
+ "version": "3.30.0",
+ "file": "lucidity-3.30.0.asar",
+ "sha256": "2397e49e9676522a3a3ed90ad136a8ffcadb6d9b55a0d7197e861ffb8c17a79e",
  "electron": "33.0.0",
- "notes": "Theme studio: show or hide sidebar tabs",
- "sig": "q/gq4hhW3McbcMABpwPEr1iJ1FCwnk7o0X+u89ftsmruI4tY3pkbqqZmy40YBrvf0zXrisgJiZ6ZNa0T+ACBDA=="
+ "notes": "Theme studio: hide the scrolling price ticker",
+ "sig": "9eaNtlXi4ly9AQBuc9e5PlKQYuZM6sr6u92GHMdnguKo8FaQx5lmObC5ZCnSNcGDkV4X/Y/vg3tzKZGWYk/KDQ=="
 }
