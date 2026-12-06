@@ -1,8 +1,8 @@
 {
- "version": "3.20.0",
- "file": "lucidity-3.20.0.asar",
- "sha256": "22d8e1a8954499d9f5d32e17e2123ae0ed90823813855b01858ec3181110e02e",
+ "version": "3.21.0",
+ "file": "lucidity-3.21.0.asar",
+ "sha256": "7875f22ea22fe6caae186b1aea33bb25bef84466b46b3f71b7b374e401cc8dc8",
  "electron": "33.0.0",
- "notes": "Fixes from the audit: crash logging and auto-reload, the companion page ships with updates, reversals get their own stop and target with fees split per leg, setup radar alerts fire once per swing, Screener and Plan hidden in the Mac app, year heatmap by trading day, Space view prices, sound off silences chimes, meme leftovers removed, Trade tab redraws less, out-of-date text fixed.",
- "sig": "7qrirz59LuceLW8Kk0dSzvBM+uq4dCkjqvujlm+z78z5CIh3XgzI1BCJxibdxm5FoU3fj8hcehnz93MI106iDQ=="
+ "notes": "Numbers glide smoothly instead of twitching; iPhone companion removed",
+ "sig": "eXBd+LIsRxw2OyIqlr3soN4xyelxtbwqDXgsFScpErO4fRFVIfOQ2nkTYeHRXx01oIs1Bhn45xs3SflcltCeCA=="
 }
