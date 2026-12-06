@@ -1,8 +1,8 @@
 {
- "version": "3.35.0",
- "file": "lucidity-3.35.0.asar",
- "sha256": "1dd61f85c6dc067cea0f571bffaf71037b80d6021b43a00828ad4672c1d7b207",
+ "version": "3.36.0",
+ "file": "lucidity-3.36.0.asar",
+ "sha256": "d58962aecf2670b718fcc27b59ed9a65242b35efbad299390924dfe9fc23f50e",
  "electron": "33.0.0",
- "notes": "Window title shows today's P&L and open positions",
- "sig": "mjgUaU2NUaOmOxRJPX7yzaiRGyUbxvUPNVgUGI0T1K7W53du0DmmwkBgKidsvuj67jv0x5qX7svuos93e4TIDg=="
+ "notes": "Extras: daily trade cap, losing-streak and pre-open warnings, zoom keys, copy and export P&L, new palette actions",
+ "sig": "YJzbaik6Om5ZsVCQB/JJ1M1rhMsr9J31QzDv4h5EyI4VC30BwarYFPiHSPVf3xFFMPDPSPgBbqVzMv4/2ZJsBQ=="
 }
