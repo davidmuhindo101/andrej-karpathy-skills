@@ -1,8 +1,8 @@
 {
- "version": "3.27.0",
- "file": "lucidity-3.27.0.asar",
- "sha256": "f806a96a8907555e6d8ceaa23fe4d5ec667c3b46e80eda2d8daf01f5236100e7",
+ "version": "3.28.0",
+ "file": "lucidity-3.28.0.asar",
+ "sha256": "6b517a670262a76d57665796168e099cb907c6240c7aba4089ceb615c91e87b9",
  "electron": "33.0.0",
- "notes": "Settings: one sound pack picker instead of two",
- "sig": "+PjxQQovEo9aqK/fb+HMMrnmtP5lrDZDcqaOMlSrZVPbCMtfo/bSTQYJW8HthtqXNwz6b3bvXzQaNwfrY2zuBQ=="
+ "notes": "Theme studio: choose which tab Lucidity opens on",
+ "sig": "jxgztaF5rCbttPBhPN96KerDxzIAQdsyWedEc1s+WYpKFgLZ24vBoIfCc2+x2JRAM4KdRoFAOh/O6FKsAsdNBw=="
 }
