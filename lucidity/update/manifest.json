@@ -1,8 +1,8 @@
 {
- "version": "3.23.0",
- "file": "lucidity-3.23.0.asar",
- "sha256": "2e551e91e2dbada75abd1cfe85a77325dd0195b43207dc17cfc9cf4902d9f220",
+ "version": "3.25.0",
+ "file": "lucidity-3.25.0.asar",
+ "sha256": "e97bf2a57e900c8ff7e37b3fd8147bf13b4b0ea94275903b335977b574813939",
  "electron": "33.0.0",
  "notes": "Office: trophy count on the wall plaque, plaque corner or hidden, save a picture of your room",
- "sig": "LwKjCPNbMb8QkUTLJOrl8LawCSvZ+OIjbR6jEgLc0XM/D1HQGjpm91ns/e5g7KCzeC9w34HVnnk7RsdAsAuwAg=="
+ "sig": "LtrT7U/jQFhlhfS1YAuYO6DF//GRQOkCxnjg2MGQt6JPMb/ubLlNqTVDi5BBiF4g/xGijlJqMrzbQWNSolPhBg=="
 }
