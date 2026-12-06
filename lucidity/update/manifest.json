@@ -1,8 +1,8 @@
 {
- "version": "3.32.0",
- "file": "lucidity-3.32.0.asar",
- "sha256": "0e5dc38237fe572a69e35461d3f8c1b0844f95c1c9b812acdac8d2dd2ef783f9",
+ "version": "3.33.0",
+ "file": "lucidity-3.33.0.asar",
+ "sha256": "7946972b661f1511a91e3d2e614cd614bd4949bec8d891e5318e456fa8fd2604",
  "electron": "33.0.0",
- "notes": "Spoken end-of-day summary at the 4 PM close; keep-on-top window option",
- "sig": "1JbHxYwbDkfcoMV1ywGW1/d+VvF3xHPoWmg+MIZjPAgQEo7tJ29KkRNokF2ZoZWllU89cPq79I9K1AibGgAGCQ=="
+ "notes": "Theme studio: custom accent color, number font, chart grid strength",
+ "sig": "7hjald2mVkO7bLXClynuxja/0ATglOqKJjgQ2GQeoZLZrTKu17lhIoheh6CLbzvB8a/jwOUu8X0LhDpJn8nFBA=="
 }
