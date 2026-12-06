@@ -1,8 +1,8 @@
 {
- "version": "3.30.0",
- "file": "lucidity-3.30.0.asar",
- "sha256": "2397e49e9676522a3a3ed90ad136a8ffcadb6d9b55a0d7197e861ffb8c17a79e",
+ "version": "3.31.0",
+ "file": "lucidity-3.31.0.asar",
+ "sha256": "f69dbb841860fa7d7a37da59dc28c8956e4c9c991d535001da34d460ae1b866c",
  "electron": "33.0.0",
- "notes": "Theme studio: hide the scrolling price ticker",
- "sig": "9eaNtlXi4ly9AQBuc9e5PlKQYuZM6sr6u92GHMdnguKo8FaQx5lmObC5ZCnSNcGDkV4X/Y/vg3tzKZGWYk/KDQ=="
+ "notes": "Option+T switches theme; pin watchlist symbols to the top",
+ "sig": "1rTZK1RvzYjGs8J7sg1IvU8n8dcHdKRrRPpbzX6woj+W3EBlGKk2UcHTIeB3XNN7/cu8zcHfdb2BWaQdgiJtDA=="
 }
