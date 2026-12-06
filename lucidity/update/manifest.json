@@ -1,8 +1,8 @@
 {
- "version": "3.33.0",
- "file": "lucidity-3.33.0.asar",
- "sha256": "7946972b661f1511a91e3d2e614cd614bd4949bec8d891e5318e456fa8fd2604",
+ "version": "3.34.0",
+ "file": "lucidity-3.34.0.asar",
+ "sha256": "97770a9d79c50f9e06d3fa780ac9e1a360c71ba000b8dd823d822d50e85873b1",
  "electron": "33.0.0",
- "notes": "Theme studio: custom accent color, number font, chart grid strength",
- "sig": "7hjald2mVkO7bLXClynuxja/0ATglOqKJjgQ2GQeoZLZrTKu17lhIoheh6CLbzvB8a/jwOUu8X0LhDpJn8nFBA=="
+ "notes": "Office: type your own text on the neon sign (letters, numbers, up to 10 characters)",
+ "sig": "VfnYeQsdgzZUUam0nVmvEvkIGXDxJnxW+3Hp4Lig8SIZUcwAID7D44Hi63Hcv7d0rb+SY1l++X2jA75Wm77tAg=="
 }
