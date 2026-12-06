@@ -1,8 +1,8 @@
 {
- "version": "3.37.0",
- "file": "lucidity-3.37.0.asar",
- "sha256": "7ea73466c8713dcfea1454bd93c8e2d0b45d4f853fc67adedc151df75e1a3a10",
+ "version": "3.38.0",
+ "file": "lucidity-3.38.0.asar",
+ "sha256": "c83a0b546997a75bda4ccaa98bbf1815680f0bb32c59c24d5d0dbe0039101fbb",
  "electron": "33.0.0",
- "notes": "Give-back warning, today and weekly stats, best and worst trade, jump to open position, copy equity, lock screen",
- "sig": "Zg7CbRMg8Arqpr6ePUiA+BuE3TUX40AKdovrWc6RoQ9yZkLRPJOA/g41J/rzIsDtVgwDjeEkRX4j+w5K7AzFBw=="
+ "notes": "Polish: accent-tinted selection, caret and scrollbars, tactile button presses, no stray text selection on controls",
+ "sig": "bVbTFrqAMLg3GvkcakOpiXSNIFaK1QVI+uskpLQqZhlm/n77mz7ijvOmMfBnHge7mtfic9Tfe5b6BNNczJM5BQ=="
 }
