@@ -1,8 +1,8 @@
 {
- "version": "3.22.3",
- "file": "lucidity-3.22.3.asar",
- "sha256": "cd2eef2cbe7e1061912722306cec0bd626ca6c791622b4ca30b079a2bfe6e5f3",
+ "version": "3.23.0",
+ "file": "lucidity-3.23.0.asar",
+ "sha256": "150f06e99a5324607568c770d30d22ba6e28fe0bdeccd6aa45d4395b4ef5a261",
  "electron": "33.0.0",
- "notes": "3.22.3: Office: drag and drop any item to move it, with a green or red landing outline.",
- "sig": "n72q5fd0hHlkXrt6SuLIHzBAQEt/7lSeuNBpLj1lVJUE7Mbz+b1+aicBXHIFfhTUG86VpG93qlmtgx+2nQeVDg=="
+ "notes": "3.23.0: Chart picture (photos, GIFs and videos behind the candles), smoother whole app, 60 fps Office walking.",
+ "sig": "dZJt+SnmVgOo+rpHFPGONeu36JsIb9Q4FJpPVtDPZCV7Dzo1BIFiK/jb/QK1LejcNfz67v/jVnJ9rBUew7FDBw=="
 }
