@@ -1,8 +1,8 @@
 {
- "version": "3.25.0",
- "file": "lucidity-3.25.0.asar",
- "sha256": "e97bf2a57e900c8ff7e37b3fd8147bf13b4b0ea94275903b335977b574813939",
+ "version": "3.26.0",
+ "file": "lucidity-3.26.0.asar",
+ "sha256": "b57c5fb36cb5f84f12d201b80527bb91846da0ad2dc6c5fe76b1913c6bf51000",
  "electron": "33.0.0",
- "notes": "Office: trophy count on the wall plaque, plaque corner or hidden, save a picture of your room",
- "sig": "LtrT7U/jQFhlhfS1YAuYO6DF//GRQOkCxnjg2MGQt6JPMb/ubLlNqTVDi5BBiF4g/xGijlJqMrzbQWNSolPhBg=="
+ "notes": "Dock icon now shows the real Lucidity icon and recolors with your theme; Interface size (90 to 125%) in Theme studio",
+ "sig": "c2Srp1gqrG/Uhgi2qrSmPfxDYY4vPfmFa0MQXnKEzZ6CU6jzn1CigJyWr/o6pnPsgCDubIECFiQzJlY4nO7bCA=="
 }
