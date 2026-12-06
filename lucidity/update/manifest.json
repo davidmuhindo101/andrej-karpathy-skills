@@ -1,8 +1,8 @@
 {
- "version": "3.26.0",
- "file": "lucidity-3.26.0.asar",
- "sha256": "b57c5fb36cb5f84f12d201b80527bb91846da0ad2dc6c5fe76b1913c6bf51000",
+ "version": "3.27.0",
+ "file": "lucidity-3.27.0.asar",
+ "sha256": "f806a96a8907555e6d8ceaa23fe4d5ec667c3b46e80eda2d8daf01f5236100e7",
  "electron": "33.0.0",
- "notes": "Dock icon now shows the real Lucidity icon and recolors with your theme; Interface size (90 to 125%) in Theme studio",
- "sig": "c2Srp1gqrG/Uhgi2qrSmPfxDYY4vPfmFa0MQXnKEzZ6CU6jzn1CigJyWr/o6pnPsgCDubIECFiQzJlY4nO7bCA=="
+ "notes": "Settings: one sound pack picker instead of two",
+ "sig": "+PjxQQovEo9aqK/fb+HMMrnmtP5lrDZDcqaOMlSrZVPbCMtfo/bSTQYJW8HthtqXNwz6b3bvXzQaNwfrY2zuBQ=="
 }
