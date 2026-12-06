@@ -1,8 +1,8 @@
 {
- "version": "3.31.0",
- "file": "lucidity-3.31.0.asar",
- "sha256": "f69dbb841860fa7d7a37da59dc28c8956e4c9c991d535001da34d460ae1b866c",
+ "version": "3.32.0",
+ "file": "lucidity-3.32.0.asar",
+ "sha256": "0e5dc38237fe572a69e35461d3f8c1b0844f95c1c9b812acdac8d2dd2ef783f9",
  "electron": "33.0.0",
- "notes": "Option+T switches theme; pin watchlist symbols to the top",
- "sig": "1rTZK1RvzYjGs8J7sg1IvU8n8dcHdKRrRPpbzX6woj+W3EBlGKk2UcHTIeB3XNN7/cu8zcHfdb2BWaQdgiJtDA=="
+ "notes": "Spoken end-of-day summary at the 4 PM close; keep-on-top window option",
+ "sig": "1JbHxYwbDkfcoMV1ywGW1/d+VvF3xHPoWmg+MIZjPAgQEo7tJ29KkRNokF2ZoZWllU89cPq79I9K1AibGgAGCQ=="
 }
