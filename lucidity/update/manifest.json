@@ -1,8 +1,8 @@
 {
- "version": "3.28.0",
- "file": "lucidity-3.28.0.asar",
- "sha256": "6b517a670262a76d57665796168e099cb907c6240c7aba4089ceb615c91e87b9",
+ "version": "3.29.0",
+ "file": "lucidity-3.29.0.asar",
+ "sha256": "8ae2833e5910067f478818f40d21b3769b1a64996aab75bece0efaf4d4f0d473",
  "electron": "33.0.0",
- "notes": "Theme studio: choose which tab Lucidity opens on",
- "sig": "jxgztaF5rCbttPBhPN96KerDxzIAQdsyWedEc1s+WYpKFgLZ24vBoIfCc2+x2JRAM4KdRoFAOh/O6FKsAsdNBw=="
+ "notes": "Theme studio: show or hide sidebar tabs",
+ "sig": "q/gq4hhW3McbcMABpwPEr1iJ1FCwnk7o0X+u89ftsmruI4tY3pkbqqZmy40YBrvf0zXrisgJiZ6ZNa0T+ACBDA=="
 }
