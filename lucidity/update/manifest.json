@@ -1,8 +1,8 @@
 {
- "version": "3.22.1",
- "file": "lucidity-3.22.1.asar",
- "sha256": "f557a5719582c74f431f58687cc4ec3360140960e4b4344710518e2cab2e3a96",
+ "version": "3.22.2",
+ "file": "lucidity-3.22.2.asar",
+ "sha256": "86e03f886feeb39ee7440bb9935a720c22ff43797ca0ff741dc2d1b8b4f02dc2",
  "electron": "33.0.0",
- "notes": "3.22.1: Office Decorate tab: Move and Rotate (R key) any item, including the default ones.",
- "sig": "Bz+S27h1Cz9UBisKh02dco3heaa3DvZ3EgicSP8d4MKI34m5B6OFKemHEREJNP8cJiEgzhgbyd+TNMeTPjpcBw=="
+ "notes": "3.22.2: Office gets its own tower icon in the left rail.",
+ "sig": "Yu+uFs0E1q7klqXl3eezDQgujK9n9eVev41quulenuiHr+T6Yaw+jycleW6SHA4I01g3NRWKmQzQCp7E5d1/BA=="
 }
