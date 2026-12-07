@@ -1,8 +1,8 @@
 {
- "version": "4.0.1",
- "file": "lucidity-4.0.1.asar",
- "sha256": "64666029c84081b7d8f489261b0cd4f5d55943c6626d92a8e5eebb4a5373336e",
+ "version": "4.0.2",
+ "file": "lucidity-4.0.2.asar",
+ "sha256": "e375c67ca6b886855a35ad0e04365ea2f5565f09815e09e81e70e6ad5797e70f",
  "electron": "33.0.0",
- "notes": "Lucidity 4.0.1: everything in 4.0 plus a fix for the liquidity engine crashing every tick (null entry in liquidity.js) that your Mac log showed.",
- "sig": "o2ZkhW0pQW+Gt3NWzVbqK7xj00uQEJVnOJY+b2Nrs2pjZi+3CWzlPgkUUMSxd6+fpJDk11O4uIRXCUNVo3bVAw=="
+ "notes": "Lucidity 4.0.2: everything in 4.0 and 4.0.1, with calmer rolling numbers (top bar and balance only, at most one roll per 1.5 s, smoother ease). Prices no longer roll on every tick.",
+ "sig": "N+3XNeS+ZIxZin/e3QAw4j3LS/zI/kSB03UhhCLxuOIacpmPD6KtfylvyNKtNUSV19+fpZF0nqPILLefKGkvBw=="
 }
