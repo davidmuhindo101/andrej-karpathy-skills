@@ -1,8 +1,8 @@
 {
- "version": "4.3.0",
- "file": "lucidity-4.3.0.asar",
- "sha256": "e4c67548a8983d724d2e39653b49f7911670b8afb33e5e3087e952477c3f1981",
+ "version": "4.3.1",
+ "file": "lucidity-4.3.1.asar",
+ "sha256": "3dd116e50ce35155737918f9a3ffbbeb4492e0a01ad31743d50f5b749b0e336c",
  "electron": "33.0.0",
- "notes": "4.3.0: more realistic market. Volatility now clusters like a real tape (calm spells and busy spells lasting about ten minutes), so 1-minute moves have realistic fat tails. Tested on ES: 1-tick spread, ~1 point 1-minute moves, no bar-to-bar drift. Also: Stats test fix.",
- "sig": "z4Dh92iMAHALo+WhhYD4eaBUV5IyhfVtDFb4Q6rVGJ59zIILnDynMNsSxoijURxXJ2YFFoKOgL30WjoIh8EyDA=="
+ "notes": "4.3.1: chart drawings keep their place when you change timeframe. A drawing now sits at the middle of the candle you drew it on, so it lands at the same spot on any timeframe instead of jumping. Drawings made on older versions may sit up to half a candle off once.",
+ "sig": "2fDSnHM4TZJVMEzmuvROsHiDX4pnfO9HJYNGpEApxk9R+yA/KTKZtNGUmwhk1wGbNKe/zJOFnm0X6b9jTh5IAQ=="
 }
