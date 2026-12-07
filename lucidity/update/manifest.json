@@ -1,8 +1,8 @@
 {
- "version": "4.3.1",
- "file": "lucidity-4.3.1.asar",
- "sha256": "3dd116e50ce35155737918f9a3ffbbeb4492e0a01ad31743d50f5b749b0e336c",
+ "version": "4.4.0",
+ "file": "lucidity-4.4.0.asar",
+ "sha256": "62ff725b67125d9c95c5b60c03787c0cc65627079310b609c036e814fbf47adc",
  "electron": "33.0.0",
- "notes": "4.3.1: chart drawings keep their place when you change timeframe. A drawing now sits at the middle of the candle you drew it on, so it lands at the same spot on any timeframe instead of jumping. Drawings made on older versions may sit up to half a candle off once.",
- "sig": "2fDSnHM4TZJVMEzmuvROsHiDX4pnfO9HJYNGpEApxk9R+yA/KTKZtNGUmwhk1wGbNKe/zJOFnm0X6b9jTh5IAQ=="
+ "notes": "4.4.0: years of history on every chart. Daily charts open with 11+ years, 1h with months and load more as you scroll left (up to 50,000 bars). Changing timeframe now keeps the same stretch of time on screen so your drawings stay where you saw them, and drawings always get their bars loaded.",
+ "sig": "uD4Fmz+ApCr6WUrprP4IG8K6v+M0sDkhNAMR6ESsaEDFWW3QPOOJBEyw3w7ek9GmugHhO7xcgj7K4V3ZlStECg=="
 }
