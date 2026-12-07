@@ -1,8 +1,8 @@
 {
- "version": "4.2.0",
- "file": "lucidity-4.2.0.asar",
- "sha256": "f175499a9f5911bc97b2a44b1e3f1ddd46e479e474728f3178d658eff1e44262",
+ "version": "4.3.0",
+ "file": "lucidity-4.3.0.asar",
+ "sha256": "e4c67548a8983d724d2e39653b49f7911670b8afb33e5e3087e952477c3f1981",
  "electron": "33.0.0",
- "notes": "Lucidity 4.2.0: real-time market clock. Every launch starts at 1x and snaps back to the real time when you're flat, so a 1-minute candle takes one real minute (and every timeframe likewise). Theme studio switch and Cmd+K action to reset it any time.",
- "sig": "0E9P4tWSsH6jOunl7+sZOj8uHKooygTG9DAdDCESHw61xsa8r+Ek+PR13hyhNZPiaB2g3ZtyYVpgQqkALA0JBQ=="
+ "notes": "4.3.0: more realistic market. Volatility now clusters like a real tape (calm spells and busy spells lasting about ten minutes), so 1-minute moves have realistic fat tails. Tested on ES: 1-tick spread, ~1 point 1-minute moves, no bar-to-bar drift. Also: Stats test fix.",
+ "sig": "z4Dh92iMAHALo+WhhYD4eaBUV5IyhfVtDFb4Q6rVGJ59zIILnDynMNsSxoijURxXJ2YFFoKOgL30WjoIh8EyDA=="
 }
