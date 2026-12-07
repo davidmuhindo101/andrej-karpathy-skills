@@ -1,8 +1,8 @@
 {
- "version": "3.38.0",
- "file": "lucidity-3.38.0.asar",
- "sha256": "c83a0b546997a75bda4ccaa98bbf1815680f0bb32c59c24d5d0dbe0039101fbb",
+ "version": "3.39.0",
+ "file": "lucidity-3.39.0.asar",
+ "sha256": "de0a040f6af7295a9592d2e4ea24d8c9d86a9aa75ac2416c25bd3bb2e7203ab8",
  "electron": "33.0.0",
- "notes": "Polish: accent-tinted selection, caret and scrollbars, tactile button presses, no stray text selection on controls",
- "sig": "bVbTFrqAMLg3GvkcakOpiXSNIFaK1QVI+uskpLQqZhlm/n77mz7ijvOmMfBnHge7mtfic9Tfe5b6BNNczJM5BQ=="
+ "notes": "Rolling digit animation on key numbers; your own pictures behind the sidebar, top bar and panels",
+ "sig": "VCc3O3aW2RGc8R88yyRkalcXCA0h5n4rzqvvbKGKLx2+ID7YArBXBX9zK179g5a9lPZOI57gtlK7qkI6KEt1AQ=="
 }
