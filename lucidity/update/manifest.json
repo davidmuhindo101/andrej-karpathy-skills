@@ -1,8 +1,8 @@
 {
- "version": "4.1.0",
- "file": "lucidity-4.1.0.asar",
- "sha256": "5540656caf71cb7df794eb5d03604b17271553b0767df2fe6942591b4fbaeccc",
+ "version": "4.2.0",
+ "file": "lucidity-4.2.0.asar",
+ "sha256": "f175499a9f5911bc97b2a44b1e3f1ddd46e479e474728f3178d658eff1e44262",
  "electron": "33.0.0",
- "notes": "Lucidity 4.1.0: sidebar, top bar and panels can now use your own video (mp4, mov, webm up to 80 MB), looping silently and pausing when hidden. Includes everything in 4.0.2.",
- "sig": "WRztaoXpVDL2+oc+I+OgYvXYKeQ4U2QHjgthKvflcqNjxGQWzM53Livz4k0pyDZvBGHgmYkd8dMDriWariKdCw=="
+ "notes": "Lucidity 4.2.0: real-time market clock. Every launch starts at 1x and snaps back to the real time when you're flat, so a 1-minute candle takes one real minute (and every timeframe likewise). Theme studio switch and Cmd+K action to reset it any time.",
+ "sig": "0E9P4tWSsH6jOunl7+sZOj8uHKooygTG9DAdDCESHw61xsa8r+Ek+PR13hyhNZPiaB2g3ZtyYVpgQqkALA0JBQ=="
 }
