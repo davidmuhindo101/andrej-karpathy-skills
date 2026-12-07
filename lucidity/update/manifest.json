@@ -1,8 +1,8 @@
 {
- "version": "4.0.0",
- "file": "lucidity-4.0.0.asar",
- "sha256": "4f125a527b1af066d872273679ed252ecd37bd1445f20313c593cffe310a9b87",
+ "version": "4.0.1",
+ "file": "lucidity-4.0.1.asar",
+ "sha256": "64666029c84081b7d8f489261b0cd4f5d55943c6626d92a8e5eebb4a5373336e",
  "electron": "33.0.0",
- "notes": "Lucidity 4.0: Office (P&L plaque, gold win flash, market-hours lighting with bells, rain on red days, saved layouts, trophy count, custom neon sign, room picture). Theme-colored Dock icon. Theme studio: accent picker, interface size, number font, chart grid, open-on tab, hide sidebar tabs, hide ticker, keep on top, your own images for sidebar/top bar/panels, rolling digit numbers. Guard rails: daily trade cap, 3-loss streak and give-back warnings, pre-open reminder, spoken end-of-day summary. Cmd+K: stats, best/worst, CSV export, copy P&L/equity, lock screen and more. Option+T theme switch, Cmd +/-/0 zoom, watchlist pin, P&L in window title, polish.",
- "sig": "I/TADW1i52P4S6bHMEUxY6sG4C3WiGLB+9PNYmxomonpBJPN9qFMn8PotPLwV/tCiMQ4dgSAqlxEhAUG97fWBw=="
+ "notes": "Lucidity 4.0.1: everything in 4.0 plus a fix for the liquidity engine crashing every tick (null entry in liquidity.js) that your Mac log showed.",
+ "sig": "o2ZkhW0pQW+Gt3NWzVbqK7xj00uQEJVnOJY+b2Nrs2pjZi+3CWzlPgkUUMSxd6+fpJDk11O4uIRXCUNVo3bVAw=="
 }
