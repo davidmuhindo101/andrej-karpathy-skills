@@ -1,8 +1,8 @@
 {
- "version": "4.6.0",
- "file": "lucidity-4.6.0.asar",
- "sha256": "42d532e76d451a9ccb17b9af19c543e17bf814c8e8e0600bb180d6f24aa15ddd",
+ "version": "5.0.0",
+ "file": "lucidity-5.0.0.asar",
+ "sha256": "3365293db2c9084b63c3e1075658b5b2c37361a8dd99e0e38f8236a577d34fe7",
  "electron": "33.0.0",
- "notes": "4.6.0: Speed on Intel Macs: integrated Intel graphics now auto-selects the lean look (no glass blur) once; override in Settings > 3D & performance. Real volume and depth: the order book is 6x deeper and traded volume is about 5x higher, much closer to real ES, NQ and stock sizes, with the same price behavior.",
- "sig": "6awCi+wBoJ3scW73nn1BnFQRXwSPzgSR39Zxb+mVx1Z1isAxtNZrHsRVvm3HoSX6gctDII4nsZtxcnDCTifhBg=="
+ "notes": "Lucidity 5.0.0: Command Center on Home with saved layouts, Trading Library in the Trading plan tab with ICT templates, Concept Library in the Progress tab with 66 lessons, demos and quizzes, VIX, yields and crypto, stop-limit orders, labeled simulated data.",
+ "sig": "Vgs5lkXELkrkNKrNLZqVq0fUbvlHmMsWS/8HSkqbrBDQ2qbXdu0+Ln1bLfLT//R/r4efFTSx/FZm3uI+0INqBg=="
 }
