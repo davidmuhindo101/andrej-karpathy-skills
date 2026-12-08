@@ -1,8 +1,8 @@
 {
- "version": "4.5.0",
- "file": "lucidity-4.5.0.asar",
- "sha256": "c213ca5b829fbf9222912c13741b771188d8834e285a0b0f69acb32011ab20e3",
+ "version": "4.6.0",
+ "file": "lucidity-4.6.0.asar",
+ "sha256": "42d532e76d451a9ccb17b9af19c543e17bf814c8e8e0600bb180d6f24aa15ddd",
  "electron": "33.0.0",
- "notes": "4.5.0: Instant interface (on by default, switch in Theme studio > Speed). Transitions, popups, page changes and toasts finish in about 0.06 s, numbers glide in 70 ms, and the launch logo is skipped.",
- "sig": "kNoi3pYIDQ2ckkDlblD42F7L5GyjFI3KKKZEr8p8mWzdPS0c+WP6YUfTrUDIgnZZmfrJuwfbeoEM1pbwnNt2BQ=="
+ "notes": "4.6.0: Speed on Intel Macs: integrated Intel graphics now auto-selects the lean look (no glass blur) once; override in Settings > 3D & performance. Real volume and depth: the order book is 6x deeper and traded volume is about 5x higher, much closer to real ES, NQ and stock sizes, with the same price behavior.",
+ "sig": "6awCi+wBoJ3scW73nn1BnFQRXwSPzgSR39Zxb+mVx1Z1isAxtNZrHsRVvm3HoSX6gctDII4nsZtxcnDCTifhBg=="
 }
