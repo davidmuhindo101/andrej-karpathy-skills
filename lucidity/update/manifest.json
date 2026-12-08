@@ -1,8 +1,8 @@
 {
- "version": "4.4.0",
- "file": "lucidity-4.4.0.asar",
- "sha256": "62ff725b67125d9c95c5b60c03787c0cc65627079310b609c036e814fbf47adc",
+ "version": "4.4.1",
+ "file": "lucidity-4.4.1.asar",
+ "sha256": "c387cedfe5f6d7f927c20cd1473e06069697dc22a2820bdbe557320ec1f06c75",
  "electron": "33.0.0",
- "notes": "4.4.0: years of history on every chart. Daily charts open with 11+ years, 1h with months and load more as you scroll left (up to 50,000 bars). Changing timeframe now keeps the same stretch of time on screen so your drawings stay where you saw them, and drawings always get their bars loaded.",
- "sig": "uD4Fmz+ApCr6WUrprP4IG8K6v+M0sDkhNAMR6ESsaEDFWW3QPOOJBEyw3w7ek9GmugHhO7xcgj7K4V3ZlStECg=="
+ "notes": "4.4.1: fixed popups sliding down when you move the mouse after opening them (a missed mouse-up left the sheet stuck to the cursor).",
+ "sig": "1jpKJZD8VDo8hW0fGvTVdzi0xiGV+fUIp5zQPKy3GvTGneFlZZ7M9vDTfNFv7N2eFfQ4a6tQkkDphFCyQbxwBA=="
 }
