@@ -1,8 +1,8 @@
 {
- "version": "4.4.1",
- "file": "lucidity-4.4.1.asar",
- "sha256": "c387cedfe5f6d7f927c20cd1473e06069697dc22a2820bdbe557320ec1f06c75",
+ "version": "4.5.0",
+ "file": "lucidity-4.5.0.asar",
+ "sha256": "c213ca5b829fbf9222912c13741b771188d8834e285a0b0f69acb32011ab20e3",
  "electron": "33.0.0",
- "notes": "4.4.1: fixed popups sliding down when you move the mouse after opening them (a missed mouse-up left the sheet stuck to the cursor).",
- "sig": "1jpKJZD8VDo8hW0fGvTVdzi0xiGV+fUIp5zQPKy3GvTGneFlZZ7M9vDTfNFv7N2eFfQ4a6tQkkDphFCyQbxwBA=="
+ "notes": "4.5.0: Instant interface (on by default, switch in Theme studio > Speed). Transitions, popups, page changes and toasts finish in about 0.06 s, numbers glide in 70 ms, and the launch logo is skipped.",
+ "sig": "kNoi3pYIDQ2ckkDlblD42F7L5GyjFI3KKKZEr8p8mWzdPS0c+WP6YUfTrUDIgnZZmfrJuwfbeoEM1pbwnNt2BQ=="
 }
