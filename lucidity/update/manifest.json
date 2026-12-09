@@ -1,8 +1,8 @@
 {
- "version": "6.0.5",
- "file": "lucidity-6.0.5.asar",
- "sha256": "1092f147c44b3090c134bfd92bb5b38ba2ca0dff5a6efc627751912bd5f2ec80",
+ "version": "6.0.6",
+ "file": "lucidity-6.0.6.asar",
+ "sha256": "d91c8db3e083fbabd7839b7dd42eac413dd6c6cd6d58114deac6a08de3aea097",
  "electron": "33.0.0",
- "notes": "6.0.5: Nested Trading Library folders; Stats shows small-sample warnings.",
- "sig": "vK+MuM2ZO75sl0nVK+31+Sa6/nzwqVQNOSoqy8gkWYHqWLAxdD7SIX2BJJ8uEiG5jdYr+dq45ogX4ZRliJRsCw=="
+ "notes": "6.0.6: Sortable watchlist columns with a SIMULATED label; R result shown in the trade editor.",
+ "sig": "aRDt48feJELcbKz6rBCNrqJ3DUrb5oI/oPMgWXDPZfjNRPdMdXsskzExXo0q5PRwoB0MzjKOapDXOoMk16QiDA=="
 }
