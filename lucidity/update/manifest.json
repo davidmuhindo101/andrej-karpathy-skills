@@ -1,8 +1,8 @@
 {
- "version": "5.0.0",
- "file": "lucidity-5.0.0.asar",
- "sha256": "3365293db2c9084b63c3e1075658b5b2c37361a8dd99e0e38f8236a577d34fe7",
+ "version": "6.0.0",
+ "file": "lucidity-6.0.0.asar",
+ "sha256": "9873e0db671898e68079f4b887b99e59bb95be11a30a3289b8c8fd891efd3195",
  "electron": "33.0.0",
- "notes": "Lucidity 5.0.0: Command Center on Home with saved layouts, Trading Library in the Trading plan tab with ICT templates, Concept Library in the Progress tab with 66 lessons, demos and quizzes, VIX, yields and crypto, stop-limit orders, labeled simulated data.",
- "sig": "Vgs5lkXELkrkNKrNLZqVq0fUbvlHmMsWS/8HSkqbrBDQ2qbXdu0+Ln1bLfLT//R/r4efFTSx/FZm3uI+0INqBg=="
+ "notes": "6.0.0: Extreme overhaul. New Instrument design layer, redesigned Command Center with interactive hero and charts, elevated Trading and Concept Libraries, original sound system with profiles and categories, image/video backgrounds at app, page and panel level, much faster chart and tab switching.",
+ "sig": "0drIpLlD+/ODVp33pcUR5T6w/OqH94KSrdLmFLf71TO2Z2F0fR4GsXQ56vPaPhXFpR20uKH8FzxfZudXx75UBQ=="
 }
