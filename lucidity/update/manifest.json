@@ -1,8 +1,8 @@
 {
- "version": "6.0.2",
- "file": "lucidity-6.0.2.asar",
- "sha256": "4c73a05de1e04b8abf1d70c4a17e0c1c4281ae4865ea02561754f437bb33aa06",
+ "version": "6.0.3",
+ "file": "lucidity-6.0.3.asar",
+ "sha256": "57ffe32118432d43ca8618778f2fc61df9858018209a3ed42fe2f57b37d638a7",
  "electron": "33.0.0",
- "notes": "6.0.2: Fixed squashed Settings rows and the Command Center equity chart on real data.",
- "sig": "NI50VtCmk7mirdm04hHjT6EIQGmBZA6HK4RszT8KkpgL4ZmDJlfR7ivaAvpLtrWE2BIXatSHGyQf8/dRmKdiDA=="
+ "notes": "6.0.3: Replay and backtest chart now has the Trade tab tools: all timeframes, chart types, indicators, smart-money overlays and drawings.",
+ "sig": "ecXH9wM+UepsdsH1JARwjiibJjpUXdXiLj4oysVB1pDJMjiig4C/9TaXnMk/SrhfxZarqdN5IDF/RohWMJbrDg=="
 }
