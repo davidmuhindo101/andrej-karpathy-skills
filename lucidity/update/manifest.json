@@ -1,8 +1,8 @@
 {
- "version": "6.0.4",
- "file": "lucidity-6.0.4.asar",
- "sha256": "4d616ae7f0132014fae9fcb3753a8960659d7fdba85832f0fa1014fec32b7bf7",
+ "version": "6.0.5",
+ "file": "lucidity-6.0.5.asar",
+ "sha256": "1092f147c44b3090c134bfd92bb5b38ba2ca0dff5a6efc627751912bd5f2ec80",
  "electron": "33.0.0",
- "notes": "6.0.4: Trading plan tab (and the Trading Library inside it) is back in the Mac app sidebar.",
- "sig": "aD9qtbhOejqFiFvXoOzxBknWbpdWNNajkkGcHheIYf+m1H+FajiOJcNYxKa3HlKBPfn280l37OMQ4AFPBft4DQ=="
+ "notes": "6.0.5: Nested Trading Library folders; Stats shows small-sample warnings.",
+ "sig": "vK+MuM2ZO75sl0nVK+31+Sa6/nzwqVQNOSoqy8gkWYHqWLAxdD7SIX2BJJ8uEiG5jdYr+dq45ogX4ZRliJRsCw=="
 }
