@@ -1,8 +1,8 @@
 {
- "version": "6.0.0",
- "file": "lucidity-6.0.0.asar",
- "sha256": "9873e0db671898e68079f4b887b99e59bb95be11a30a3289b8c8fd891efd3195",
+ "version": "6.0.1",
+ "file": "lucidity-6.0.1.asar",
+ "sha256": "e5147096d7a791d69e8311ad860f2077f01cdf1e3933ead9c94d8c3df0d7ad8e",
  "electron": "33.0.0",
- "notes": "6.0.0: Extreme overhaul. New Instrument design layer, redesigned Command Center with interactive hero and charts, elevated Trading and Concept Libraries, original sound system with profiles and categories, image/video backgrounds at app, page and panel level, much faster chart and tab switching.",
- "sig": "0drIpLlD+/ODVp33pcUR5T6w/OqH94KSrdLmFLf71TO2Z2F0fR4GsXQ56vPaPhXFpR20uKH8FzxfZudXx75UBQ=="
+ "notes": "6.0.1: Faster. Removed the Concept Library, aurora backdrop, glass blur, entrance animations and background warm-up; Command Center chart fix; Home refreshes less often.",
+ "sig": "Jf4ul7sx3tl9EJm2S+ndjdsy75iY39rEYEvuiHp2lrTUx0iVlO/N8uDu6Y+JJiV+qvZHTpwGOmiyjeAmzn+9DA=="
 }
