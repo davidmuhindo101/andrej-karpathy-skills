@@ -1,8 +1,8 @@
 {
- "version": "6.0.1",
- "file": "lucidity-6.0.1.asar",
- "sha256": "e5147096d7a791d69e8311ad860f2077f01cdf1e3933ead9c94d8c3df0d7ad8e",
+ "version": "6.0.2",
+ "file": "lucidity-6.0.2.asar",
+ "sha256": "4c73a05de1e04b8abf1d70c4a17e0c1c4281ae4865ea02561754f437bb33aa06",
  "electron": "33.0.0",
- "notes": "6.0.1: Faster. Removed the Concept Library, aurora backdrop, glass blur, entrance animations and background warm-up; Command Center chart fix; Home refreshes less often.",
- "sig": "Jf4ul7sx3tl9EJm2S+ndjdsy75iY39rEYEvuiHp2lrTUx0iVlO/N8uDu6Y+JJiV+qvZHTpwGOmiyjeAmzn+9DA=="
+ "notes": "6.0.2: Fixed squashed Settings rows and the Command Center equity chart on real data.",
+ "sig": "NI50VtCmk7mirdm04hHjT6EIQGmBZA6HK4RszT8KkpgL4ZmDJlfR7ivaAvpLtrWE2BIXatSHGyQf8/dRmKdiDA=="
 }
