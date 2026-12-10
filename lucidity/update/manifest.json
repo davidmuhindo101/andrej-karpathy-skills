@@ -1,8 +1,8 @@
 {
- "version": "6.1.1",
- "file": "lucidity-6.1.1.asar",
- "sha256": "0da0a17c4a690d767a507be7ff71e2282e72740a8a2e894c4ad3b3e37d5ca303",
+ "version": "6.2.0",
+ "file": "lucidity-6.2.0.asar",
+ "sha256": "1309eaa2e3bd8ff71dbc9ba60906bc20f3db3739bc5099d04366de3af4e530fb",
  "electron": "33.0.0",
- "notes": "Home equity chart: stray one-off data points no longer draw spikes.",
- "sig": "6jRoSeVCpqgckI0HT4ugpzbxl/K0Ly5iGxdl8Rt+mHOJWEYMO+rVVAcGFP7OlKrftuhklgfWg8fIq5XqatpEAw=="
+ "notes": "6.2.0: session clock, win rate by strategy/session/hour, mistake tags and cost chart, candle-by-candle trade replay.",
+ "sig": "adgiGpis64kIkKo3ZEHW8ZlyvPlrRJheiY0blpq/ATN0v2+r16xK0UFDYmyDi9VpfGMK+OdM8FzUXJ2cHeO8Cg=="
 }
