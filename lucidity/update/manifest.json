@@ -1,8 +1,8 @@
 {
- "version": "6.2.0",
- "file": "lucidity-6.2.0.asar",
- "sha256": "1309eaa2e3bd8ff71dbc9ba60906bc20f3db3739bc5099d04366de3af4e530fb",
+ "version": "6.3.0",
+ "file": "lucidity-6.3.0.asar",
+ "sha256": "77e032119859c2a559b8a144e0ac1328c6bcd5ac0e6245d81b7939fbeb600ff6",
  "electron": "33.0.0",
- "notes": "6.2.0: session clock, win rate by strategy/session/hour, mistake tags and cost chart, candle-by-candle trade replay.",
- "sig": "adgiGpis64kIkKo3ZEHW8ZlyvPlrRJheiY0blpq/ATN0v2+r16xK0UFDYmyDi9VpfGMK+OdM8FzUXJ2cHeO8Cg=="
+ "notes": "6.3.0: spoken daily briefing, best and worst weekday, multi-timeframe chart view, no redraw work while the window is hidden.",
+ "sig": "PxhSoLRPIhMEvpDtLYE9e8dY1Jrw0IoTCSP5LS9eUI2MjIXHjgST42/nG5fgIuU0VnxCfg5yVcrSYSPs7dyBDw=="
 }
