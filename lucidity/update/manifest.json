@@ -1,8 +1,8 @@
 {
- "version": "6.4.0",
- "file": "lucidity-6.4.0.asar",
- "sha256": "280bb9d94dd9a84764da52b25cb7e73309574d68ae6c7b116f600e587173595f",
+ "version": "6.5.0",
+ "file": "lucidity-6.5.0.asar",
+ "sha256": "d77357e4903f1da5438f0b48102904cdcc4fea3465933586bf5377995083f029",
  "electron": "33.0.0",
- "notes": "6.4.0: chart upgrades - risk box in dollars, replay from candle, crosshair distance, chart templates, trade markers, hide drawings",
- "sig": "EfjPudZrW2ty60Yaus561904DTPPuqntWhUq/wsKu7YpwfskMWlrG5AAQkz0QTItV2169H4d8z0/9FfvPLPgCA=="
+ "notes": "6.5.0: warning before news, alerts on lines you draw, spot-the-sweep drill, two symbols side by side",
+ "sig": "mnekR3Y5dcFNLqEwTVRhBQeKmyrTv0EHi3MJzoc2amEGrQKqIL7fiVi/ochibJM3TrW4uLIKTiifeHmrNoe1Ag=="
 }
