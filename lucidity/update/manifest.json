@@ -1,8 +1,8 @@
 {
- "version": "6.3.0",
- "file": "lucidity-6.3.0.asar",
- "sha256": "77e032119859c2a559b8a144e0ac1328c6bcd5ac0e6245d81b7939fbeb600ff6",
+ "version": "6.4.0",
+ "file": "lucidity-6.4.0.asar",
+ "sha256": "280bb9d94dd9a84764da52b25cb7e73309574d68ae6c7b116f600e587173595f",
  "electron": "33.0.0",
- "notes": "6.3.0: spoken daily briefing, best and worst weekday, multi-timeframe chart view, no redraw work while the window is hidden.",
- "sig": "PxhSoLRPIhMEvpDtLYE9e8dY1Jrw0IoTCSP5LS9eUI2MjIXHjgST42/nG5fgIuU0VnxCfg5yVcrSYSPs7dyBDw=="
+ "notes": "6.4.0: chart upgrades - risk box in dollars, replay from candle, crosshair distance, chart templates, trade markers, hide drawings",
+ "sig": "EfjPudZrW2ty60Yaus561904DTPPuqntWhUq/wsKu7YpwfskMWlrG5AAQkz0QTItV2169H4d8z0/9FfvPLPgCA=="
 }
