@@ -1,8 +1,8 @@
 {
- "version": "6.1.0",
- "file": "lucidity-6.1.0.asar",
- "sha256": "6029d8044ec92aaa25aed34e3a6f7da05e4e423ce9ba5524655ffe4c011ccaaa",
+ "version": "6.1.1",
+ "file": "lucidity-6.1.1.asar",
+ "sha256": "0da0a17c4a690d767a507be7ff71e2282e72740a8a2e894c4ad3b3e37d5ca303",
  "electron": "33.0.0",
- "notes": "Accessibility and colours, Settings search, Concept Library with 66 deeper lessons and pictures, shortcut sheet, journal CSV, replay scenarios",
- "sig": "0m5/dZ/87N1XQuGNDtKBe08gxYHf0zqYAau/1afHVSYq/OWgIso+mWc999T0jzF/ykCDa6uxkJQUtIagfngFDg=="
+ "notes": "Home equity chart: stray one-off data points no longer draw spikes.",
+ "sig": "6jRoSeVCpqgckI0HT4ugpzbxl/K0Ly5iGxdl8Rt+mHOJWEYMO+rVVAcGFP7OlKrftuhklgfWg8fIq5XqatpEAw=="
 }
