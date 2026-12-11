@@ -1,8 +1,8 @@
 {
- "version": "6.5.1",
- "file": "lucidity-6.5.1.asar",
- "sha256": "353f6764bb0b8243b988fe03be5e89c66e2e5757da036f6c9b6024648f39847c",
+ "version": "6.5.2",
+ "file": "lucidity-6.5.2.asar",
+ "sha256": "e4bee1daa70a3ed36832de81992a2d7697e041279540056d2006b17f3e7124b7",
  "electron": "33.0.0",
- "notes": "6.5.1: cleaner Trade toolbar, Labels switch, Alerts button, tidier Home, Tools list",
- "sig": "vyXHqsWQn4iygNhPPCY8PNpUdxuuGfwqGhgvfUUxFcvDkyU6ZGM/4nqGa/3nfzyJOcSZncyols7rCrcasD5KCg=="
+ "notes": "6.5.2: Backup & restore window with preview, safety copy and undo",
+ "sig": "aCaxowN3is0pWSD5sBbzms2u5Q+RLds32MVA7O83obzoiJE47huu1DETNzgo+CXD9WokkXB7pkbfiVcZpdF6CQ=="
 }
