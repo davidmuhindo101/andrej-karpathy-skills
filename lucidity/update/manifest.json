@@ -1,8 +1,8 @@
 {
- "version": "6.5.2",
- "file": "lucidity-6.5.2.asar",
- "sha256": "e4bee1daa70a3ed36832de81992a2d7697e041279540056d2006b17f3e7124b7",
+ "version": "6.5.3",
+ "file": "lucidity-6.5.3.asar",
+ "sha256": "2792021aab33c7f116589f6e43a520964fa1d3592a66a6ffd6bb8b35405a9853",
  "electron": "33.0.0",
- "notes": "6.5.2: Backup & restore window with preview, safety copy and undo",
- "sig": "aCaxowN3is0pWSD5sBbzms2u5Q+RLds32MVA7O83obzoiJE47huu1DETNzgo+CXD9WokkXB7pkbfiVcZpdF6CQ=="
+ "notes": "6.5.3: smoother chart and fewer freezes (lighter indicator updates, staggered Arena bots, fewer label recalcs)",
+ "sig": "unx2Nh/ClmrULkUG9tTDgfoU4wbtWs/N5u2OAMkSjzcDuUv4saIrn648QLzvZRmPXf/X52rFcDk7085WKJcLAA=="
 }
