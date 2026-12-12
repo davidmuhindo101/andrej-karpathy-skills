@@ -1,8 +1,8 @@
 {
- "version": "6.5.4",
- "file": "lucidity-6.5.4.asar",
- "sha256": "7cf49e12062a60a1d3e1bad584cbec85d186529b0869502c9fac25f314cc3c2e",
+ "version": "6.5.5",
+ "file": "lucidity-6.5.5.asar",
+ "sha256": "78bdf2969f0517923bde589ad6ddb40882f51649b54d96f59b860bab0cab435a",
  "electron": "33.0.0",
- "notes": "6.5.4: Pair view full width, panic flatten (Cmd+Shift+X), size per symbol, end-of-day review, target/stop sounds, chart video pauses when not in front, Settings tidy-up fixed",
- "sig": "FA5SckGEK898OsStjA45xtDgl54glnVhs17R3bhZoFLbK/562ViNwL7vLFbKxvRR6uF9Xy/78xJCBw+yF9CYBA=="
+ "notes": "6.5.5: Speed check (Settings, Tools, Cmd+K) times every tab on this Mac. Fast mode stops animation and hides the chart picture, and turning it off restores your choices.",
+ "sig": "wHA0mSHFKt5/hk8IFI1ynodQ5kVwrhekouIsbZKdRD9VQ3s6zYLDZ0GWAOsWzU0sYYa71CLF4jlq4iHRrK5+CQ=="
 }
