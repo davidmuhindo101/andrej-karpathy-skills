@@ -1,8 +1,8 @@
 {
- "version": "6.5.8",
- "file": "lucidity-6.5.8.asar",
- "sha256": "1862a86ae4692ffddd8c5f5af8917aa02a309052fee2b5f96ae38ffa45cdf15a",
+ "version": "6.5.9",
+ "file": "lucidity-6.5.9.asar",
+ "sha256": "c8705b7a5a6cbfd928fe923f42e9cb623513fbcc2cd5ce77182f04bb93433872",
  "electron": "33.0.0",
- "notes": "6.5.8: lighter app. Arena and bots removed, Concept Library removed, Home refreshes every 6 s, top bar only rebuilds when something changes.",
- "sig": "ZZzBuvnPYU8lgSXuav087j08jwIIa1ryR5FcM3tL31KOvLl8wU50uwSXIbRENKXNOpz86Xig3dkVaZkDc06RCg=="
+ "notes": "6.5.9: removes the invisible panel glow shadows that made Trade, Lab and Stats slow to appear (about 40% faster on screen in testing).",
+ "sig": "uBiqBWuBmiPMXieGM2kKhgvr9ASOwq5aNngx2ZTVDoG5+ffHKSmlZoOBHvA5fSlWODDNwq9AWPX4rPkTOd/IBg=="
 }
