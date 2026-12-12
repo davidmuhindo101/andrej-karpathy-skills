@@ -1,8 +1,8 @@
 {
- "version": "6.5.9",
- "file": "lucidity-6.5.9.asar",
- "sha256": "c8705b7a5a6cbfd928fe923f42e9cb623513fbcc2cd5ce77182f04bb93433872",
+ "version": "6.5.10",
+ "file": "lucidity-6.5.10.asar",
+ "sha256": "2e244ccd61963aff3f79511d967dabd3c556f37f161db5a27c72eaa33c32f82d",
  "electron": "33.0.0",
- "notes": "6.5.9: removes the invisible panel glow shadows that made Trade, Lab and Stats slow to appear (about 40% faster on screen in testing).",
- "sig": "uBiqBWuBmiPMXieGM2kKhgvr9ASOwq5aNngx2ZTVDoG5+ffHKSmlZoOBHvA5fSlWODDNwq9AWPX4rPkTOd/IBg=="
+ "notes": "6.5.10: Speed check now also tests Trade with one kind of drawing switched off at a time, to find what causes the paint freezes.",
+ "sig": "3rDTM/x9BVv9RmLywO0ox5LzOC8dByQ/NoiYOfbecND9V8BJuhEZWEsQBEvAxHVjfyRhXnWzA/inXozRe5ZOBA=="
 }
