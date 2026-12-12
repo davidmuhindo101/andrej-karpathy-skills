@@ -1,8 +1,8 @@
 {
- "version": "6.5.10",
- "file": "lucidity-6.5.10.asar",
- "sha256": "2e244ccd61963aff3f79511d967dabd3c556f37f161db5a27c72eaa33c32f82d",
+ "version": "6.5.11",
+ "file": "lucidity-6.5.11.asar",
+ "sha256": "38926af38d02c0d5b3afdf8a7d7fe8b2f1c59b4a5d9c1ca4841e58991f27fd9b",
  "electron": "33.0.0",
- "notes": "6.5.10: Speed check now also tests Trade with one kind of drawing switched off at a time, to find what causes the paint freezes.",
- "sig": "3rDTM/x9BVv9RmLywO0ox5LzOC8dByQ/NoiYOfbecND9V8BJuhEZWEsQBEvAxHVjfyRhXnWzA/inXozRe5ZOBA=="
+ "notes": "6.5.11: lighter Office (fewer redraws per second) and the app no longer reopens on the Office tab.",
+ "sig": "PfuLJXWjMCllGW/MLadDwpsJGrfP2G/9pWzQtdDLenm/ZisiL6PGSbgDLdP8EN8ytWTAl8VMZJjsoeCIQ1rDAA=="
 }
