@@ -1,8 +1,8 @@
 {
- "version": "6.5.6",
- "file": "lucidity-6.5.6.asar",
- "sha256": "52d148eaaaa75331b0929d572bad6e632ecf2e2064efb67638e54dad958c7223",
+ "version": "6.5.7",
+ "file": "lucidity-6.5.7.asar",
+ "sha256": "aaf36f7d93310b0037f79e38953b47b95ba778042013bba51357f705b0392753",
  "electron": "33.0.0",
- "notes": "6.5.6: big lag fix. The app no longer redraws the whole window 60 times a second when nothing is moving; background glow is still; ticker and live dot step gently; Stop all motion stops the ticker.",
- "sig": "J0bPIfzLrbXHwccMoHEJZaX3znk2OEgh/ib/8Sg1NKUfL5kAZpeo5sNuM8vhg7TxoMx9VizpIGJUx0pYVSm9Dw=="
+ "notes": "6.5.7: Trade chart shows candles first and draws zones 150 ms later. Speed check now logs the Trade tab frame by frame. Fast mode checkbox stays in sync.",
+ "sig": "iOdEuJ3etZ79FddjY95oBCVBTOlBuKKzDoSbz8dvWLrnqj7xN2eKrdSKCgiqc0jPpVhjxrGj7sDTK1a7G+8UDA=="
 }
