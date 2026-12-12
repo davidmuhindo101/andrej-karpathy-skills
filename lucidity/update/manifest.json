@@ -1,8 +1,8 @@
 {
- "version": "6.5.5",
- "file": "lucidity-6.5.5.asar",
- "sha256": "78bdf2969f0517923bde589ad6ddb40882f51649b54d96f59b860bab0cab435a",
+ "version": "6.5.6",
+ "file": "lucidity-6.5.6.asar",
+ "sha256": "52d148eaaaa75331b0929d572bad6e632ecf2e2064efb67638e54dad958c7223",
  "electron": "33.0.0",
- "notes": "6.5.5: Speed check (Settings, Tools, Cmd+K) times every tab on this Mac. Fast mode stops animation and hides the chart picture, and turning it off restores your choices.",
- "sig": "wHA0mSHFKt5/hk8IFI1ynodQ5kVwrhekouIsbZKdRD9VQ3s6zYLDZ0GWAOsWzU0sYYa71CLF4jlq4iHRrK5+CQ=="
+ "notes": "6.5.6: big lag fix. The app no longer redraws the whole window 60 times a second when nothing is moving; background glow is still; ticker and live dot step gently; Stop all motion stops the ticker.",
+ "sig": "J0bPIfzLrbXHwccMoHEJZaX3znk2OEgh/ib/8Sg1NKUfL5kAZpeo5sNuM8vhg7TxoMx9VizpIGJUx0pYVSm9Dw=="
 }
