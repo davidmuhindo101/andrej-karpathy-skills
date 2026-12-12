@@ -1,8 +1,8 @@
 {
- "version": "6.5.11",
- "file": "lucidity-6.5.11.asar",
- "sha256": "38926af38d02c0d5b3afdf8a7d7fe8b2f1c59b4a5d9c1ca4841e58991f27fd9b",
+ "version": "6.5.12",
+ "file": "lucidity-6.5.12.asar",
+ "sha256": "c770789b54e0d539b05c236a74bfd58902d8896e31ef01bb69c951b7fb3a5673",
  "electron": "33.0.0",
- "notes": "6.5.11: lighter Office (fewer redraws per second) and the app no longer reopens on the Office tab.",
- "sig": "PfuLJXWjMCllGW/MLadDwpsJGrfP2G/9pWzQtdDLenm/ZisiL6PGSbgDLdP8EN8ytWTAl8VMZJjsoeCIQ1rDAA=="
+ "notes": "6.5.12: removes the always-on full-window effects canvas that slowed every repaint; it now exists only while a burst plays.",
+ "sig": "0PkMFM58qPLuCZoSCfHNsgHj7y9InDiSDMM3RUux/qJNVqvas/SvidxBfywfwX03yrhjQd3XDCDqwrBELVadAw=="
 }
