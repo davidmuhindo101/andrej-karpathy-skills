@@ -1,8 +1,8 @@
 {
- "version": "6.5.14",
- "file": "lucidity-6.5.14.asar",
- "sha256": "de294621f1f7fa0f450860954f5a96be407b61afe0d930aa8e5b7cf385be3a40",
+ "version": "6.5.15",
+ "file": "lucidity-6.5.15.asar",
+ "sha256": "5f0bc90eed6635aff60539638ccb1835b0166bd0f71c114c7973fdd09171e35d",
  "electron": "33.0.0",
- "notes": "Smoother crosshair on Trade: moving the mouse over the chart no longer redraws all zones and drawings, so fast movement stays responsive.",
- "sig": "zowhDwnAZ3NUEf0JXnTBXDq/eKIXhwbcnDbu8hcMNI6GtkgeQSp4/yspl+VmMgpNzfPMLoDpn2YCsw8QgY7LAg=="
+ "notes": "Trade: depth of market starts hidden (Hide/Show button), new Size by risk button ($ next to contracts), voice engine loads after startup, chart skips redraws while hidden.",
+ "sig": "M4ap7mkCWwmxvpQrMYSEKVpweWF2rjmzw9vrhmyxzC27XoLGUIIrjEn18IQb2Af7Z9INO8LNpF7LNaNpFTgIDw=="
 }
