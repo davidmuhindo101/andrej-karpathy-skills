@@ -1,8 +1,8 @@
 {
- "version": "6.7.2",
- "file": "lucidity-6.7.2.asar",
- "sha256": "d8186ab7a657db1f6449f396a4764ee95bbe7a888e55fe1b4fa372285bd55b6a",
+ "version": "6.7.3",
+ "file": "lucidity-6.7.3.asar",
+ "sha256": "d41412a4f648841971b83f29b70cd5c988ef31d16e81b1f7cc7db82fdf49b8c6",
  "electron": "33.0.0",
- "notes": "Smoother chart dragging and zooming: heavy overlays redraw after you let go; background effects off in full screen.",
- "sig": "3JykVsmB4U+jZxYimflnV7XCMbxKacwb+YmRFNNsNtHDPJ9gTQ9vBWuDnbZi6RHl2jnsj4jTY0BppgfrCsXxCA=="
+ "notes": "Faster timeframe switching: builds about a third of the candles; older history still loads when you scroll left.",
+ "sig": "fMaVCoe96sKpGIOSWh1XEK4Vvker6whxbxCZn01O3f4Tim9VmRlSkAgd7weBXGCvC7CvCWgAl16E4EcpLyj0Bg=="
 }
