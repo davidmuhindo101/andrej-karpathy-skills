@@ -1,8 +1,8 @@
 {
- "version": "6.7.1",
- "file": "lucidity-6.7.1.asar",
- "sha256": "6d57f668a9dbd17bf47f5c47645814a2b2e45baa95305b2ccd5d64690fe10292",
+ "version": "6.7.2",
+ "file": "lucidity-6.7.2.asar",
+ "sha256": "d8186ab7a657db1f6449f396a4764ee95bbe7a888e55fe1b4fa372285bd55b6a",
  "electron": "33.0.0",
- "notes": "Full screen chart: Chart only option (H) hides every bar and panel.",
- "sig": "6aXN2qoN3BZusqSlwwZm8h3E60f3aJIlGS2VI708D5VitD/bI+BTNETCulTsSsOzfl2lMYfHsAKvpx4vwf3/DQ=="
+ "notes": "Smoother chart dragging and zooming: heavy overlays redraw after you let go; background effects off in full screen.",
+ "sig": "3JykVsmB4U+jZxYimflnV7XCMbxKacwb+YmRFNNsNtHDPJ9gTQ9vBWuDnbZi6RHl2jnsj4jTY0BppgfrCsXxCA=="
 }
