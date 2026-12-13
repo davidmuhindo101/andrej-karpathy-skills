@@ -1,8 +1,8 @@
 {
- "version": "6.5.15",
- "file": "lucidity-6.5.15.asar",
- "sha256": "5f0bc90eed6635aff60539638ccb1835b0166bd0f71c114c7973fdd09171e35d",
+ "version": "6.6.0",
+ "file": "lucidity-6.6.0.asar",
+ "sha256": "a77e3893ba9ca84aae118fbd194492a2d26eb4531abddfa779d69afee1d5ba89",
  "electron": "33.0.0",
- "notes": "Trade: depth of market starts hidden (Hide/Show button), new Size by risk button ($ next to contracts), voice engine loads after startup, chart skips redraws while hidden.",
- "sig": "M4ap7mkCWwmxvpQrMYSEKVpweWF2rjmzw9vrhmyxzC27XoLGUIIrjEn18IQb2Af7Z9INO8LNpF7LNaNpFTgIDw=="
+ "notes": "Lucidity 6.6.0, the Definitive Edition: drawing redo (Cmd+Shift+Z), Delete key and note editing; futures VWAP resets at the 6 PM open; real-data label shows loading, delayed or offline copy; security policy blocks injected code; the Concept Library is back with 68 checked lessons, loaded only when you open it.",
+ "sig": "ruGBG2tG8mUQwEvw7NQcAC1KK414Ygcxy2V4KN3QmUjlMM2np9qu9V9CQDIFE7+RTU+q91NLUSp4NpNniPJKDw=="
 }
