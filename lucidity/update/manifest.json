@@ -1,8 +1,8 @@
 {
- "version": "6.7.0",
- "file": "lucidity-6.7.0.asar",
- "sha256": "3581d89378d285d3021562bb3cc6895556beb9fe2f5161f2b944c0ca0ec87899",
+ "version": "6.7.1",
+ "file": "lucidity-6.7.1.asar",
+ "sha256": "6d57f668a9dbd17bf47f5c47645814a2b2e45baa95305b2ccd5d64690fe10292",
  "electron": "33.0.0",
- "notes": "Full screen chart: press Z or the new button in the Trade header for a simple chart-only view with the drawing strip, order panel and positions drawer.",
- "sig": "/5rnoSzFljOoVxapPI9C/HsuKalUk2Cema0qgl10Ef2MHLsgbSszDplHjBiAkRGxASqe9XBNz+MtQ3djV7tIBA=="
+ "notes": "Full screen chart: Chart only option (H) hides every bar and panel.",
+ "sig": "6aXN2qoN3BZusqSlwwZm8h3E60f3aJIlGS2VI708D5VitD/bI+BTNETCulTsSsOzfl2lMYfHsAKvpx4vwf3/DQ=="
 }
