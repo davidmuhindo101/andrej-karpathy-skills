@@ -1,8 +1,8 @@
 {
- "version": "6.5.13",
- "file": "lucidity-6.5.13.asar",
- "sha256": "99fff89d0b006ae4ec0cebd9d63f3ffd6314c5987152a06348ce107be7048891",
+ "version": "6.5.14",
+ "file": "lucidity-6.5.14.asar",
+ "sha256": "de294621f1f7fa0f450860954f5a96be407b61afe0d930aa8e5b7cf385be3a40",
  "electron": "33.0.0",
- "notes": "Trade tab much faster on older Macs: charts draw at 1x on low-tier graphics (Settings > Graphics mode > Chart sharpness to change), faster startup and less idle CPU, Graphics mode option, Speed check tests Trade parts. No features removed.",
- "sig": "udBfXeR8Uv5XyGhdaS1YgsYxOxAaQTCnS+S3W9dq4GJ2Z41Jf5chA6PR0uRVK7GypvQphpKngFePLZjC33xJBQ=="
+ "notes": "Smoother crosshair on Trade: moving the mouse over the chart no longer redraws all zones and drawings, so fast movement stays responsive.",
+ "sig": "zowhDwnAZ3NUEf0JXnTBXDq/eKIXhwbcnDbu8hcMNI6GtkgeQSp4/yspl+VmMgpNzfPMLoDpn2YCsw8QgY7LAg=="
 }
