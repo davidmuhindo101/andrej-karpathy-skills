@@ -1,8 +1,8 @@
 {
- "version": "6.5.12",
- "file": "lucidity-6.5.12.asar",
- "sha256": "c770789b54e0d539b05c236a74bfd58902d8896e31ef01bb69c951b7fb3a5673",
+ "version": "6.5.13",
+ "file": "lucidity-6.5.13.asar",
+ "sha256": "99fff89d0b006ae4ec0cebd9d63f3ffd6314c5987152a06348ce107be7048891",
  "electron": "33.0.0",
- "notes": "6.5.12: removes the always-on full-window effects canvas that slowed every repaint; it now exists only while a burst plays.",
- "sig": "0PkMFM58qPLuCZoSCfHNsgHj7y9InDiSDMM3RUux/qJNVqvas/SvidxBfywfwX03yrhjQd3XDCDqwrBELVadAw=="
+ "notes": "Trade tab much faster on older Macs: charts draw at 1x on low-tier graphics (Settings > Graphics mode > Chart sharpness to change), faster startup and less idle CPU, Graphics mode option, Speed check tests Trade parts. No features removed.",
+ "sig": "udBfXeR8Uv5XyGhdaS1YgsYxOxAaQTCnS+S3W9dq4GJ2Z41Jf5chA6PR0uRVK7GypvQphpKngFePLZjC33xJBQ=="
 }
