@@ -1,8 +1,8 @@
 {
- "version": "6.6.1",
- "file": "lucidity-6.6.1.asar",
- "sha256": "ddf56f7d9d88aa3118af1f23edc23d810269fed265d091b6760d820e02e452df",
+ "version": "6.7.0",
+ "file": "lucidity-6.7.0.asar",
+ "sha256": "3581d89378d285d3021562bb3cc6895556beb9fe2f5161f2b944c0ca0ec87899",
  "electron": "33.0.0",
- "notes": "Simulator retune: candles, wicks, regular-hours volume, volatility and news spikes follow real markets more closely from 14 Dec on. Older candles are unchanged.",
- "sig": "B4A/JFbxs0uRW/kHWz4KeBHre50cl+vXQ8JZCbH3A0N/xdJCRWBZLVoBtl4VHZnTbksH8II8v8XO2larl0heCA=="
+ "notes": "Full screen chart: press Z or the new button in the Trade header for a simple chart-only view with the drawing strip, order panel and positions drawer.",
+ "sig": "/5rnoSzFljOoVxapPI9C/HsuKalUk2Cema0qgl10Ef2MHLsgbSszDplHjBiAkRGxASqe9XBNz+MtQ3djV7tIBA=="
 }
