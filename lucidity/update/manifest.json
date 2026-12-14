@@ -1,8 +1,8 @@
 {
- "version": "6.7.3",
- "file": "lucidity-6.7.3.asar",
- "sha256": "d41412a4f648841971b83f29b70cd5c988ef31d16e81b1f7cc7db82fdf49b8c6",
+ "version": "6.8.0",
+ "file": "lucidity-6.8.0.asar",
+ "sha256": "16d2c24c905659f7e4e849ef59c8f3c1d2aede5bc03efefa23e322e9bd497641",
  "electron": "33.0.0",
- "notes": "Faster timeframe switching: builds about a third of the candles; older history still loads when you scroll left.",
- "sig": "fMaVCoe96sKpGIOSWh1XEK4Vvker6whxbxCZn01O3f4Tim9VmRlSkAgd7weBXGCvC7CvCWgAl16E4EcpLyj0Bg=="
+ "notes": "Faster Trade tab: the chart stays loaded when you switch tabs or symbols, smoother pan and zoom, lower idle CPU, fixed a memory leak. Markets now sits on Home and Accounts & payouts in Stats & journal (switch at the top).",
+ "sig": "YhG57y2vXIOW2R1MGOoFMyECfLhGk9VHfBXYs20gcAT+zHXeACaJ5pZIc0x6oVA0PehIRRTg9UmuFUnQ38jRCQ=="
 }
