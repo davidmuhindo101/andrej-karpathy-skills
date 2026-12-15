@@ -1,8 +1,8 @@
 {
- "version": "6.8.7",
- "file": "lucidity-6.8.7.asar",
- "sha256": "0454f5f885176106a2aec360c26953f0ab3fc86aed963c94eb788f6def8242ef",
+ "version": "6.8.8",
+ "file": "lucidity-6.8.8.asar",
+ "sha256": "703f0b749e59285353dd214314ea312a1eee9fe7f964857f783655a3e61bd405",
  "electron": "33.0.0",
- "notes": "Multi-chart cells show their charts again. The crosshair no longer freezes while a live candle updates.",
- "sig": "LGQEDQud9ypVm+4qALdwsM9EC/VgfhWJYfdknC6r5ypal0hKuoy7CgJzqX7/NBl4o8SCcPyzsPMDjRWUPKuCCg=="
+ "notes": "Full screen one-tap bar (SELL, typed quantity, BUY) in Trade and Replay. Replay gets a Live speed: market time runs at real time.",
+ "sig": "gKeGubi/B6vhWpGslr3ZrEV1RrSlJ6ZWL+EW8d1TwrXfdoMqsUtxR2z7uECW+hwb0dPRehMasLv33Bd7izoAAg=="
 }
