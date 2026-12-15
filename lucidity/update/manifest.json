@@ -1,8 +1,8 @@
 {
- "version": "6.8.5",
- "file": "lucidity-6.8.5.asar",
- "sha256": "b161ad74c41dc43b8638588da730045d57b064355319bb6958b4f76c470ad494",
+ "version": "6.8.7",
+ "file": "lucidity-6.8.7.asar",
+ "sha256": "0454f5f885176106a2aec360c26953f0ab3fc86aed963c94eb788f6def8242ef",
  "electron": "33.0.0",
- "notes": "Chart panel restyled TradingView-style in Trade and Replay: flat icon toolbar with hover and selected states, vertical drawing strip on the left.",
- "sig": "SiR9vIxAVgCOMIWUgC81CaH9WjqxaeNnLao+uhAN4ImFnQL+fdqTKluicRx0n/ktgiFzKz6X7n55ieBaA19vCw=="
+ "notes": "Multi-chart cells show their charts again. The crosshair no longer freezes while a live candle updates.",
+ "sig": "LGQEDQud9ypVm+4qALdwsM9EC/VgfhWJYfdknC6r5ypal0hKuoy7CgJzqX7/NBl4o8SCcPyzsPMDjRWUPKuCCg=="
 }
