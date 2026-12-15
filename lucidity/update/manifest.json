@@ -1,8 +1,8 @@
 {
- "version": "6.8.4",
- "file": "lucidity-6.8.4.asar",
- "sha256": "714fa2be518340b30f10dccbe2ceb1ca8fc4e154d19901ad2a7979e762791cfb",
+ "version": "6.8.5",
+ "file": "lucidity-6.8.5.asar",
+ "sha256": "b161ad74c41dc43b8638588da730045d57b064355319bb6958b4f76c470ad494",
  "electron": "33.0.0",
- "notes": "Replay mode now has full screen: chart fills the window, all drawing tools in a strip on the left, and a draggable floating buy/sell and quantity box. Esc exits.",
- "sig": "bYrZA1kLhNVPur9hU5Rf55HtSWLcr8g67jxu5GZq8d3MnEPq2EeW+YOMAuz1cvyq5wKA67z2SKrsD3/70ylyDg=="
+ "notes": "Chart panel restyled TradingView-style in Trade and Replay: flat icon toolbar with hover and selected states, vertical drawing strip on the left.",
+ "sig": "SiR9vIxAVgCOMIWUgC81CaH9WjqxaeNnLao+uhAN4ImFnQL+fdqTKluicRx0n/ktgiFzKz6X7n55ieBaA19vCw=="
 }
