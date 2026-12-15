@@ -1,8 +1,8 @@
 {
- "version": "6.8.2",
- "file": "lucidity-6.8.2.asar",
- "sha256": "48eaee9df0aac310a52d191105c4d21ff05e59b8f105701a168679ad5986894c",
+ "version": "6.8.3",
+ "file": "lucidity-6.8.3.asar",
+ "sha256": "ce260576250fcdc2e4667df1c3712ec81a5c402d1932a8cc36641bfc4272a8a1",
  "electron": "33.0.0",
- "notes": "Crosshair lines now follow the mouse directly, with no chart redraw in between. Full screen: floating draggable buy/sell and quantity box, full drawing strip on the left, side order panel optional (Panel button).",
- "sig": "32CTuWHGfWosnFWHFQqlbJqpqBtjc3bcq7jAgMJs9unsdUhXcAUk3Td23zcF11lOItz75HmDEhlJBCI/9f4zBQ=="
+ "notes": "Full screen fixes: the floating buy/sell box no longer sits on the Today strip, and the top toolbar no longer runs under the corner buttons.",
+ "sig": "A9hC49q36AvVRnbX2lqLq5bXo4kxxiTmpDSPqQAaf4leKsivK7SKgA9e3ByipmIhlib136vhq/TR0HiI9pvDAQ=="
 }
