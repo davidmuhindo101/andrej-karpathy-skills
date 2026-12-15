@@ -1,8 +1,8 @@
 {
- "version": "6.8.0",
- "file": "lucidity-6.8.0.asar",
- "sha256": "16d2c24c905659f7e4e849ef59c8f3c1d2aede5bc03efefa23e322e9bd497641",
+ "version": "6.8.1",
+ "file": "lucidity-6.8.1.asar",
+ "sha256": "80015130a3e8199393b7a7a39566182d694c2a851f72060a12d50c2a727d0689",
  "electron": "33.0.0",
- "notes": "Faster Trade tab: the chart stays loaded when you switch tabs or symbols, smoother pan and zoom, lower idle CPU, fixed a memory leak. Markets now sits on Home and Accounts & payouts in Stats & journal (switch at the top).",
- "sig": "YhG57y2vXIOW2R1MGOoFMyECfLhGk9VHfBXYs20gcAT+zHXeACaJ5pZIc0x6oVA0PehIRRTg9UmuFUnQ38jRCQ=="
+ "notes": "Crosshair now runs at 60 fps on Intel Macs (no more whole-window repaint on every mouse move). Full screen Trade keeps every tool: all timeframes, layouts, MTF, Pair, workspaces, labels, drawings menu, rules and today strip. New Settings > Crosshair check.",
+ "sig": "+shH5zGuC1ZtjOvovtGzaN3tL1NkknTDjanZkBxVFlzOYRgxDT+ZxOgwZ+Z0CZGB28own8m0vKZQfQSEjNL4Cw=="
 }
