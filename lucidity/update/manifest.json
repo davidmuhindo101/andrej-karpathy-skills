@@ -1,8 +1,8 @@
 {
- "version": "6.8.1",
- "file": "lucidity-6.8.1.asar",
- "sha256": "80015130a3e8199393b7a7a39566182d694c2a851f72060a12d50c2a727d0689",
+ "version": "6.8.2",
+ "file": "lucidity-6.8.2.asar",
+ "sha256": "48eaee9df0aac310a52d191105c4d21ff05e59b8f105701a168679ad5986894c",
  "electron": "33.0.0",
- "notes": "Crosshair now runs at 60 fps on Intel Macs (no more whole-window repaint on every mouse move). Full screen Trade keeps every tool: all timeframes, layouts, MTF, Pair, workspaces, labels, drawings menu, rules and today strip. New Settings > Crosshair check.",
- "sig": "+shH5zGuC1ZtjOvovtGzaN3tL1NkknTDjanZkBxVFlzOYRgxDT+ZxOgwZ+Z0CZGB28own8m0vKZQfQSEjNL4Cw=="
+ "notes": "Crosshair lines now follow the mouse directly, with no chart redraw in between. Full screen: floating draggable buy/sell and quantity box, full drawing strip on the left, side order panel optional (Panel button).",
+ "sig": "32CTuWHGfWosnFWHFQqlbJqpqBtjc3bcq7jAgMJs9unsdUhXcAUk3Td23zcF11lOItz75HmDEhlJBCI/9f4zBQ=="
 }
