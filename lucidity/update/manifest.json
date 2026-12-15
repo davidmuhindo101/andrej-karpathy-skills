@@ -1,8 +1,8 @@
 {
- "version": "6.9.2",
- "file": "lucidity-6.9.2.asar",
- "sha256": "9b41ca520be03cc63bbc44228c16cc5fdcd1392e7fe7a9cf891db2f4aaedbd85",
+ "version": "6.9.3",
+ "file": "lucidity-6.9.3.asar",
+ "sha256": "ac9d925a25b11eefc0f075cb991890ba9b92191a934d7ca49f037298bedd8e39",
  "electron": "33.0.0",
- "notes": "6.9.2: Glass dashboard (Home cards and sidebar, Lucidity colors, hover lift, no live blur) with a Settings switch to turn it off. Daily volume bars now vary with each day's range and the weekday instead of repeating.",
- "sig": "eIEmLZo2QfYZPsDKBLNU0gF3021I4Q7itX7m59hm4rj2aL6UvrmM8My4BBJoDrmT2Q3tbDg2iVVgOJQXrdyPDA=="
+ "notes": "6.9.3: Back to the previous look. The glass dashboard is now off by default (Settings > Glass dashboard turns it on). Volume fix kept.",
+ "sig": "okP1zu6xI7cG4R1nkjnQ2g8Yn6bFgk1AhObla16/u/598eU3u4OBiOvwOY/QE4f6COOYTIhvuJSZbAC2J1qcAQ=="
 }
