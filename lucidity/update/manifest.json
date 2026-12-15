@@ -1,8 +1,8 @@
 {
- "version": "6.9.0",
- "file": "lucidity-6.9.0.asar",
- "sha256": "179a8a1510f1e5376507bfca7a116ff5ae7e7be113b40039b1a7be240d7ff392",
+ "version": "6.9.1",
+ "file": "lucidity-6.9.1.asar",
+ "sha256": "5d1a0cd4b97d898e24cd2c47a3a908b9e11b323636059124607f3676ea92124c",
  "electron": "33.0.0",
- "notes": "6.9.0: many more drawing tools (Fibonacci, pitchforks, Gann, patterns, ranges, shapes, notes), grouped fly-outs, a Favorites section, and thin TradingView-style icons. Works in Trade and Replay, including full screen.",
- "sig": "fXcvWxqJuwewtYAUEgsFcgYsDMX1tAaKn1x+DTOktIJKAbn+AqG2JK4JNMnIxhV7xkLvNT4k2Y5FZPqet28rAg=="
+ "notes": "6.9.1: Home cards get a glassy look in Lucidity's own colors: rounder cards, soft highlight edge, lift on hover. No live blur, so no slowdown.",
+ "sig": "auUVsJyJlOhRTxE9uThnhrlF0M/HU292gHJr1Yo8HVB1gh6QyEv+CwFxJP6mGlOyuN7KOwcYnU7w++iiBgYEDA=="
 }
