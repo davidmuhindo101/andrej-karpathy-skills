@@ -1,8 +1,8 @@
 {
- "version": "6.9.1",
- "file": "lucidity-6.9.1.asar",
- "sha256": "5d1a0cd4b97d898e24cd2c47a3a908b9e11b323636059124607f3676ea92124c",
+ "version": "6.9.2",
+ "file": "lucidity-6.9.2.asar",
+ "sha256": "9b41ca520be03cc63bbc44228c16cc5fdcd1392e7fe7a9cf891db2f4aaedbd85",
  "electron": "33.0.0",
- "notes": "6.9.1: Home cards get a glassy look in Lucidity's own colors: rounder cards, soft highlight edge, lift on hover. No live blur, so no slowdown.",
- "sig": "auUVsJyJlOhRTxE9uThnhrlF0M/HU292gHJr1Yo8HVB1gh6QyEv+CwFxJP6mGlOyuN7KOwcYnU7w++iiBgYEDA=="
+ "notes": "6.9.2: Glass dashboard (Home cards and sidebar, Lucidity colors, hover lift, no live blur) with a Settings switch to turn it off. Daily volume bars now vary with each day's range and the weekday instead of repeating.",
+ "sig": "eIEmLZo2QfYZPsDKBLNU0gF3021I4Q7itX7m59hm4rj2aL6UvrmM8My4BBJoDrmT2Q3tbDg2iVVgOJQXrdyPDA=="
 }
