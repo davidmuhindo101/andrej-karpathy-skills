@@ -1,8 +1,8 @@
 {
- "version": "6.9.3",
- "file": "lucidity-6.9.3.asar",
- "sha256": "ac9d925a25b11eefc0f075cb991890ba9b92191a934d7ca49f037298bedd8e39",
+ "version": "6.9.4",
+ "file": "lucidity-6.9.4.asar",
+ "sha256": "37661dd30fcddae7015a681ffe24fb166cbebfe9247e74ea9fd6888e90c81550",
  "electron": "33.0.0",
- "notes": "6.9.3: Back to the previous look. The glass dashboard is now off by default (Settings > Glass dashboard turns it on). Volume fix kept.",
- "sig": "okP1zu6xI7cG4R1nkjnQ2g8Yn6bFgk1AhObla16/u/598eU3u4OBiOvwOY/QE4f6COOYTIhvuJSZbAC2J1qcAQ=="
+ "notes": "6.9.4: Fixes the cursor freezing 1-2 seconds after you move the mouse: the animated backdrop now pauses while the mouse moves. Adds a cursor guard test.",
+ "sig": "f5lI9uTkksXml0LL++NL6wiIJc77k7SwPdTpB5Lz4AbHofnVnM9VfBx+Rwrv9CvRFJleJq2FWSllbasSjbpqAQ=="
 }
