@@ -1,8 +1,8 @@
 {
- "version": "6.8.9",
- "file": "lucidity-6.8.9.asar",
- "sha256": "8bdf4475caa6857f402864b78b8a70e0cde2d6c5eb2aa2a41f075ce15f4a08e6",
+ "version": "6.9.0",
+ "file": "lucidity-6.9.0.asar",
+ "sha256": "179a8a1510f1e5376507bfca7a116ff5ae7e7be113b40039b1a7be240d7ff392",
  "electron": "33.0.0",
- "notes": "Every timeframe on Trade can scroll back as far as the 1Y chart (40 years) via a sliding history window; Latest button returns to live. Drawing strip no longer stretches the chart card.",
- "sig": "9Hewg9vwCknV34TryYiUCLjknk9pUnR6pMtcL/dI9L1VmPU9b/J62bZgPTVBuCQMDPaUD2NCRThknrVaJB3ADA=="
+ "notes": "6.9.0: many more drawing tools (Fibonacci, pitchforks, Gann, patterns, ranges, shapes, notes), grouped fly-outs, a Favorites section, and thin TradingView-style icons. Works in Trade and Replay, including full screen.",
+ "sig": "fXcvWxqJuwewtYAUEgsFcgYsDMX1tAaKn1x+DTOktIJKAbn+AqG2JK4JNMnIxhV7xkLvNT4k2Y5FZPqet28rAg=="
 }
