@@ -1,8 +1,8 @@
 {
- "version": "6.9.4",
- "file": "lucidity-6.9.4.asar",
- "sha256": "37661dd30fcddae7015a681ffe24fb166cbebfe9247e74ea9fd6888e90c81550",
+ "version": "6.9.5",
+ "file": "lucidity-6.9.5.asar",
+ "sha256": "10da6bb53c11bc8ca61b3ee951b6cd18dcd965d10f364058c474a20209e8cc77",
  "electron": "33.0.0",
- "notes": "6.9.4: Fixes the cursor freezing 1-2 seconds after you move the mouse: the animated backdrop now pauses while the mouse moves. Adds a cursor guard test.",
- "sig": "f5lI9uTkksXml0LL++NL6wiIJc77k7SwPdTpB5Lz4AbHofnVnM9VfBx+Rwrv9CvRFJleJq2FWSllbasSjbpqAQ=="
+ "notes": "6.9.5: Cursor freeze fix, round two. The scrolling ticker and pulsing dots now pause while the mouse moves and repaint far less often. Also fixes a small error in the animated backdrop from 6.9.4.",
+ "sig": "nPwx4FibKfIf4XMwvDKqaxXKlLg2USc2qjw79LFBnP/t40ilfcdmUKV8sDK9u6uOt1D432x79FYXOjKIWDUbAA=="
 }
