@@ -1,8 +1,8 @@
 {
- "version": "6.11.0",
- "file": "lucidity-6.11.0.asar",
- "sha256": "d973974d431c97b58c69dc1db2f00f25204f2e37d46a3b2c4bc7142d6de8e773",
+ "version": "6.12.0",
+ "file": "lucidity-6.12.0.asar",
+ "sha256": "8ec1d42a37ddce317c61c6e5288fc714e8968bad3a670fca4c128eabca1522be",
  "electron": "33.0.0",
- "notes": "6.11.0: trades tagged FVG / OB / Sweep / IFVG at entry (editable in the journal), By setup card with win rate and average R, faded Asia / London / New York session boxes on intraday charts (Indicators switch).",
- "sig": "Oh4hx7TOB8ikoymy9X0aoQ8c7jluG4c2tBZ6kcfIsYZSUjigI/rzJ6YYSvXa+TAK8PLSi/oBwBVavKL33/BzBQ=="
+ "notes": "Cursor freeze fixed: the Trade chart holds 5,000 bars instead of 50,000 (freezes of 300-600 ms every tick are gone; older history still loads as you scroll left). Risk Dial: set $ at risk, drag the stop, size follows.",
+ "sig": "1INWT1+z+KGRaqs3DzjHAscmSy4QKf8QY06qF0Zo/QWZBfV8zoANwoEGWrGS4A2HReMQU+OVIWrA1Iz/fWhMCw=="
 }
