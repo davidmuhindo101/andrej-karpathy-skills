@@ -1,8 +1,8 @@
 {
- "version": "6.10.0",
- "file": "lucidity-6.10.0.asar",
- "sha256": "fe2a5a8d65840a5e7e6d898d7c659e10dc3fa9d63975bb6359a9d6c9ded4bbf8",
+ "version": "6.11.0",
+ "file": "lucidity-6.11.0.asar",
+ "sha256": "d973974d431c97b58c69dc1db2f00f25204f2e37d46a3b2c4bc7142d6de8e773",
  "electron": "33.0.0",
- "notes": "6.10.0: ½@1R partial-profit ladder (opt-in, ticket button), chart snapshot in the journal saved to Saved Charts, Pair side by side in full screen, live fps meter + auto Fast mode + JARVIS alert under 30 fps, notes pinned to a price level.",
- "sig": "NLAxqe8unoWGm7AY55OrQOcvS3Fg667cMJsowpE4ryV9dguRdOo+LcsW9T7hm14CnbPF67WEgMhmcPo7RBnxAA=="
+ "notes": "6.11.0: trades tagged FVG / OB / Sweep / IFVG at entry (editable in the journal), By setup card with win rate and average R, faded Asia / London / New York session boxes on intraday charts (Indicators switch).",
+ "sig": "Oh4hx7TOB8ikoymy9X0aoQ8c7jluG4c2tBZ6kcfIsYZSUjigI/rzJ6YYSvXa+TAK8PLSi/oBwBVavKL33/BzBQ=="
 }
