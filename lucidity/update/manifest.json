@@ -1,8 +1,8 @@
 {
- "version": "6.9.5",
- "file": "lucidity-6.9.5.asar",
- "sha256": "10da6bb53c11bc8ca61b3ee951b6cd18dcd965d10f364058c474a20209e8cc77",
+ "version": "6.10.0",
+ "file": "lucidity-6.10.0.asar",
+ "sha256": "fe2a5a8d65840a5e7e6d898d7c659e10dc3fa9d63975bb6359a9d6c9ded4bbf8",
  "electron": "33.0.0",
- "notes": "6.9.5: Cursor freeze fix, round two. The scrolling ticker and pulsing dots now pause while the mouse moves and repaint far less often. Also fixes a small error in the animated backdrop from 6.9.4.",
- "sig": "nPwx4FibKfIf4XMwvDKqaxXKlLg2USc2qjw79LFBnP/t40ilfcdmUKV8sDK9u6uOt1D432x79FYXOjKIWDUbAA=="
+ "notes": "6.10.0: ½@1R partial-profit ladder (opt-in, ticket button), chart snapshot in the journal saved to Saved Charts, Pair side by side in full screen, live fps meter + auto Fast mode + JARVIS alert under 30 fps, notes pinned to a price level.",
+ "sig": "NLAxqe8unoWGm7AY55OrQOcvS3Fg667cMJsowpE4ryV9dguRdOo+LcsW9T7hm14CnbPF67WEgMhmcPo7RBnxAA=="
 }
