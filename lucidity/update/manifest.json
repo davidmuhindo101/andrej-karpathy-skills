@@ -1,8 +1,8 @@
 {
- "version": "6.14.0",
- "file": "lucidity-6.14.0.asar",
- "sha256": "fa2d1cd7185d469478d72e0ef8e022ff4a2e96c06f13ba0f6b621d4aaf86dc09",
+ "version": "6.15.0",
+ "file": "lucidity-6.15.0.asar",
+ "sha256": "9629d54325ccdddd06e11f430518a0a7603e7a2c684997d95490c207ea378574",
  "electron": "33.0.0",
- "notes": "6.14.0: design pass. Quieter top bar, flatter cards, SELL/BUY prices no longer cut off, sidebar stays put on long pages, Settings switches match. Nothing you use changes how it works.",
- "sig": "+BkQpYwXFyKhWnf2EUTPMd8ElSlQOHBFPQGOw4jPU6Sm+TjmVBXn6x7OxRG1pPRKgpqUGdCt/tnV2J44D/YzAQ=="
+ "notes": "6.15.0 Terminal: app-style shell (title bar, status bar, Cmd+K, tooltips), multi-panel Trade workspace with resizable saved layouts (Execute/Analyze/Focus, W), watchlist, dense terminal screens, FX Replay-style journal, one-click 1:1 heat map, Indicators toggles redraw instantly. Settings > Classic look brings back the old look.",
+ "sig": "rb0XYcLGont5ZbwhbkAjOiuRbOpVCS/4wi+wuAAJIcWpr3MqnlEDl3OUUxBPJ0W5iY8lMt4lyDqs4gzex48qBg=="
 }
