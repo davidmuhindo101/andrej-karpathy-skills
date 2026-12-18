@@ -1,8 +1,8 @@
 {
- "version": "6.13.0",
- "file": "lucidity-6.13.0.asar",
- "sha256": "df3bcced0e7e3152665735676c794e474834d39fc6e6a58b469f61a92206d95c",
+ "version": "6.14.0",
+ "file": "lucidity-6.14.0.asar",
+ "sha256": "fa2d1cd7185d469478d72e0ef8e022ff4a2e96c06f13ba0f6b621d4aaf86dc09",
  "electron": "33.0.0",
- "notes": "6.13.0: drawings stay in place after a timeframe switch, JARVIS voice no longer burns CPU while silent, cursor stall fixes, Focused Trade layout (Settings switch), big price + flash, SIM/REAL badge + bar countdown, Replay Go to/Blind/Costs, challenge builder, Edge check, tilt guard, session plan, trade grades, shortcut sheet (?).",
- "sig": "jKxA5g+1uI1pIN2B78LuH2cv9PpQczAU8+KwviVRXjxlhmVX66fpJnj/tPUtzasjS++FuqZPZfPbe5OlPq6/BA=="
+ "notes": "6.14.0: design pass. Quieter top bar, flatter cards, SELL/BUY prices no longer cut off, sidebar stays put on long pages, Settings switches match. Nothing you use changes how it works.",
+ "sig": "+BkQpYwXFyKhWnf2EUTPMd8ElSlQOHBFPQGOw4jPU6Sm+TjmVBXn6x7OxRG1pPRKgpqUGdCt/tnV2J44D/YzAQ=="
 }
