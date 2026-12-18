@@ -1,8 +1,8 @@
 {
- "version": "6.12.0",
- "file": "lucidity-6.12.0.asar",
- "sha256": "8ec1d42a37ddce317c61c6e5288fc714e8968bad3a670fca4c128eabca1522be",
+ "version": "6.13.0",
+ "file": "lucidity-6.13.0.asar",
+ "sha256": "df3bcced0e7e3152665735676c794e474834d39fc6e6a58b469f61a92206d95c",
  "electron": "33.0.0",
- "notes": "Cursor freeze fixed: the Trade chart holds 5,000 bars instead of 50,000 (freezes of 300-600 ms every tick are gone; older history still loads as you scroll left). Risk Dial: set $ at risk, drag the stop, size follows.",
- "sig": "1INWT1+z+KGRaqs3DzjHAscmSy4QKf8QY06qF0Zo/QWZBfV8zoANwoEGWrGS4A2HReMQU+OVIWrA1Iz/fWhMCw=="
+ "notes": "6.13.0: drawings stay in place after a timeframe switch, JARVIS voice no longer burns CPU while silent, cursor stall fixes, Focused Trade layout (Settings switch), big price + flash, SIM/REAL badge + bar countdown, Replay Go to/Blind/Costs, challenge builder, Edge check, tilt guard, session plan, trade grades, shortcut sheet (?).",
+ "sig": "jKxA5g+1uI1pIN2B78LuH2cv9PpQczAU8+KwviVRXjxlhmVX66fpJnj/tPUtzasjS++FuqZPZfPbe5OlPq6/BA=="
 }
