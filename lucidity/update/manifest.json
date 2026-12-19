@@ -1,8 +1,8 @@
 {
- "version": "6.15.0",
- "file": "lucidity-6.15.0.asar",
- "sha256": "9629d54325ccdddd06e11f430518a0a7603e7a2c684997d95490c207ea378574",
+ "version": "6.15.1",
+ "file": "lucidity-6.15.1.asar",
+ "sha256": "8b4ff98d991c6f0807bbc9b7832597d0bdb20c8224f733e023001f157540c521",
  "electron": "33.0.0",
- "notes": "6.15.0 Terminal: app-style shell (title bar, status bar, Cmd+K, tooltips), multi-panel Trade workspace with resizable saved layouts (Execute/Analyze/Focus, W), watchlist, dense terminal screens, FX Replay-style journal, one-click 1:1 heat map, Indicators toggles redraw instantly. Settings > Classic look brings back the old look.",
- "sig": "rb0XYcLGont5ZbwhbkAjOiuRbOpVCS/4wi+wuAAJIcWpr3MqnlEDl3OUUxBPJ0W5iY8lMt4lyDqs4gzex48qBg=="
+ "notes": "6.15.1: fixes the symbol label running into the big price in full screen, and the stop/target dollar amounts printing over the Tap chart buttons in the order ticket.",
+ "sig": "/SpKSPDQMeNK0UN9g37e2Ypsh84vqM22c//aHKZD3tFaIn510J83kVWFNW+CVcoL9v1Z6oX81uJqi2zxxSuCDQ=="
 }
