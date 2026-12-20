@@ -1,8 +1,8 @@
 {
- "version": "6.17.0",
- "file": "lucidity-6.17.0.asar",
- "sha256": "41310077915621514e88f3527ec2c93808fa75f913649747b9f43df2b8a63617",
+ "version": "6.18.0",
+ "file": "lucidity-6.18.0.asar",
+ "sha256": "cb0334e359ed4532338881e9daf379dbb2db5fef2544b69e7f154bd7b70d2762",
  "electron": "33.0.0",
- "notes": "6.17.0: daily, weekly and monthly candles are now built from the 1-minute bars (from 14 Dec 2026 on), so they match the 1m chart exactly. Older history is unchanged. A new independent candle audit checks every timeframe.",
- "sig": "WMQKapfYHajNsfu1lkNDmePkgXfZCHW/229QqBPxaGhE0awosmx/k1gega02QyPNtKlHv8b+m9UQ7BAVdzWHBA=="
+ "notes": "6.18.0: Strategy Lab gets Realistic fills (entries and stops slip, a gap through a stop fills at the open) and a Walk-forward test that fits on the past and trades the next unseen window.",
+ "sig": "i1108A0DiwyO7nnNrWO34iaebFpaSOT38Z2I9qSIJj62q0/e89LEW10nqrLb4kd/tdcKT6fmu8hqnYU5EADLAA=="
 }
