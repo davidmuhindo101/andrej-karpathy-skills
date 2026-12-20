@@ -1,8 +1,8 @@
 {
- "version": "6.16.0",
- "file": "lucidity-6.16.0.asar",
- "sha256": "ee6c390b2cdc0e64f0cd881d65a2e7d919f0bd81ceed045282270f73ae28511b",
+ "version": "6.17.0",
+ "file": "lucidity-6.17.0.asar",
+ "sha256": "41310077915621514e88f3527ec2c93808fa75f913649747b9f43df2b8a63617",
  "electron": "33.0.0",
- "notes": "6.16.0: slimmer BUY/SELL in your theme colors, plus Entry grade, R-only mode, Sweep radar, Ghost bracket, Missed by a tick, Bracket memory, Trade rewind, saved chart layouts per symbol (new ones are off by default where they change anything), and a smoother background rule scan.",
- "sig": "BZ6k3g8HcNS/QBVHUq5mUUfoEUbNvURQxufMoUL7GQ8L2LgVst/KIpSsjtiNvozTPrk9iGuGjbKgXW+myUEeAQ=="
+ "notes": "6.17.0: daily, weekly and monthly candles are now built from the 1-minute bars (from 14 Dec 2026 on), so they match the 1m chart exactly. Older history is unchanged. A new independent candle audit checks every timeframe.",
+ "sig": "WMQKapfYHajNsfu1lkNDmePkgXfZCHW/229QqBPxaGhE0awosmx/k1gega02QyPNtKlHv8b+m9UQ7BAVdzWHBA=="
 }
