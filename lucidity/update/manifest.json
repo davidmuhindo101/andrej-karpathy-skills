@@ -1,8 +1,8 @@
 {
- "version": "6.19.0",
- "file": "lucidity-6.19.0.asar",
- "sha256": "03df64067b1a5d69bffc1b241c82c6e9fbed4f364f6d0f2194ddc5ea20716831",
+ "version": "6.20.0",
+ "file": "lucidity-6.20.0.asar",
+ "sha256": "2e72fae42a88ba1f9715741db0ea82634efb7fdd5ee7db81b3bb86e5fa503a97",
  "electron": "33.0.0",
- "notes": "6.19.0: a Performance card on Home shows how Lucidity is running: frame rate, lowest and average, worst frame, memory and speed mode. It costs nothing while you are on other tabs.",
- "sig": "zZGf2f9qrrlX8197OFLM8BhiuPZvVIEEv4qlxgS5IORpN4sW6DWOSVBsWuM34xhswMVxArnCA2VIhoKzt+7+AA=="
+ "notes": "6.20.0: your buys and sells are now drawn on the exact price they filled at (a ring and a short tick on the candle, with B or S and the size), instead of arrows under or over the whole candle.",
+ "sig": "S2iPWcRRProeBxHLJfsZawLCOAbGOlTMOGvrc1O5h9+5njU1XILl0wOORd4RhawEQMn/gKiPk0g8m6OqzUncDg=="
 }
