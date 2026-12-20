@@ -1,8 +1,8 @@
 {
- "version": "6.18.0",
- "file": "lucidity-6.18.0.asar",
- "sha256": "cb0334e359ed4532338881e9daf379dbb2db5fef2544b69e7f154bd7b70d2762",
+ "version": "6.19.0",
+ "file": "lucidity-6.19.0.asar",
+ "sha256": "03df64067b1a5d69bffc1b241c82c6e9fbed4f364f6d0f2194ddc5ea20716831",
  "electron": "33.0.0",
- "notes": "6.18.0: Strategy Lab gets Realistic fills (entries and stops slip, a gap through a stop fills at the open) and a Walk-forward test that fits on the past and trades the next unseen window.",
- "sig": "i1108A0DiwyO7nnNrWO34iaebFpaSOT38Z2I9qSIJj62q0/e89LEW10nqrLb4kd/tdcKT6fmu8hqnYU5EADLAA=="
+ "notes": "6.19.0: a Performance card on Home shows how Lucidity is running: frame rate, lowest and average, worst frame, memory and speed mode. It costs nothing while you are on other tabs.",
+ "sig": "zZGf2f9qrrlX8197OFLM8BhiuPZvVIEEv4qlxgS5IORpN4sW6DWOSVBsWuM34xhswMVxArnCA2VIhoKzt+7+AA=="
 }
