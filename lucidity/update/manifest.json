@@ -1,8 +1,8 @@
 {
- "version": "6.15.1",
- "file": "lucidity-6.15.1.asar",
- "sha256": "8b4ff98d991c6f0807bbc9b7832597d0bdb20c8224f733e023001f157540c521",
+ "version": "6.16.0",
+ "file": "lucidity-6.16.0.asar",
+ "sha256": "ee6c390b2cdc0e64f0cd881d65a2e7d919f0bd81ceed045282270f73ae28511b",
  "electron": "33.0.0",
- "notes": "6.15.1: fixes the symbol label running into the big price in full screen, and the stop/target dollar amounts printing over the Tap chart buttons in the order ticket.",
- "sig": "/SpKSPDQMeNK0UN9g37e2Ypsh84vqM22c//aHKZD3tFaIn510J83kVWFNW+CVcoL9v1Z6oX81uJqi2zxxSuCDQ=="
+ "notes": "6.16.0: slimmer BUY/SELL in your theme colors, plus Entry grade, R-only mode, Sweep radar, Ghost bracket, Missed by a tick, Bracket memory, Trade rewind, saved chart layouts per symbol (new ones are off by default where they change anything), and a smoother background rule scan.",
+ "sig": "BZ6k3g8HcNS/QBVHUq5mUUfoEUbNvURQxufMoUL7GQ8L2LgVst/KIpSsjtiNvozTPrk9iGuGjbKgXW+myUEeAQ=="
 }
