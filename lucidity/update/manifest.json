@@ -1,8 +1,8 @@
 {
- "version": "6.21.0",
- "file": "lucidity-6.21.0.asar",
- "sha256": "3cb042c19ccb0a836f4cceaa85d5b2841285ff6426d35e88600a57ca2d0f9f5c",
+ "version": "6.22.0",
+ "file": "lucidity-6.22.0.asar",
+ "sha256": "be5ca420017fb5d4e84b068f7134fdb79be9e9fc503267bc78fc3be457c899dd",
  "electron": "33.0.0",
- "notes": "6.21.0: when a trade closes, its result (+$250 · 2.1R) rises from the exit price on the chart once, then disappears. New 3D market view (Cmd+K or Settings > Tools): the last 72 five-minute bars as a liquidity landscape that slowly orbits while open and costs nothing when closed. Also includes the 6.20.1 start-up fix and clearer session-box labels. Switch the pop off with Cmd+K > Trade pop effect.",
- "sig": "kVzSgDEZ8hqnlCotmKC1toRqcnI4SVkIxqMYh3HKhriFNV39lraP5mfTDgvQ1mfoebV8wpurirLPJk8GYCJTAw=="
+ "notes": "6.22.0: order pills (target, P&L, stop) no longer overlap when their prices are close, and fair-value-gap bands are limited to the 3 newest and end just past the live candle instead of running across the whole chart.",
+ "sig": "TJ/yb7TDk+tEsOm/WgSi5LHxtkRDdhv0O16jS1HjJljr6rkw/bP1XjU2eNzXwYrJDDfT5AZPc/CJ99/ivJeMBw=="
 }
