@@ -1,8 +1,8 @@
 {
- "version": "6.22.0",
- "file": "lucidity-6.22.0.asar",
- "sha256": "be5ca420017fb5d4e84b068f7134fdb79be9e9fc503267bc78fc3be457c899dd",
+ "version": "6.23.0",
+ "file": "lucidity-6.23.0.asar",
+ "sha256": "6f14bc03693608456ca278dc4416804691474d053615873d67eac4be077e9053",
  "electron": "33.0.0",
- "notes": "6.22.0: order pills (target, P&L, stop) no longer overlap when their prices are close, and fair-value-gap bands are limited to the 3 newest and end just past the live candle instead of running across the whole chart.",
- "sig": "TJ/yb7TDk+tEsOm/WgSi5LHxtkRDdhv0O16jS1HjJljr6rkw/bP1XjU2eNzXwYrJDDfT5AZPc/CJ99/ivJeMBw=="
+ "notes": "Safer: damaged saved data is kept and a backup offered, a small save no longer replaces a good backup, a broken update rolls itself back, and the app can no longer send data to other sites. Smoother mouse movement on Trade. Fixed: daily candle could take yesterday's prices; Library PDF export did nothing.",
+ "sig": "PTvyy/qD4lFvwb010lhvpIukS+A0IR+GiHTYABzYuD4bM8hAmOp6hP1XgQjBMBrzhUO5s0WLjwox/nL4j02OAw=="
 }
