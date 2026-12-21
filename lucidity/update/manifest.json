@@ -1,8 +1,8 @@
 {
- "version": "6.20.0",
- "file": "lucidity-6.20.0.asar",
- "sha256": "2e72fae42a88ba1f9715741db0ea82634efb7fdd5ee7db81b3bb86e5fa503a97",
+ "version": "6.21.0",
+ "file": "lucidity-6.21.0.asar",
+ "sha256": "3cb042c19ccb0a836f4cceaa85d5b2841285ff6426d35e88600a57ca2d0f9f5c",
  "electron": "33.0.0",
- "notes": "6.20.0: your buys and sells are now drawn on the exact price they filled at (a ring and a short tick on the candle, with B or S and the size), instead of arrows under or over the whole candle.",
- "sig": "S2iPWcRRProeBxHLJfsZawLCOAbGOlTMOGvrc1O5h9+5njU1XILl0wOORd4RhawEQMn/gKiPk0g8m6OqzUncDg=="
+ "notes": "6.21.0: when a trade closes, its result (+$250 · 2.1R) rises from the exit price on the chart once, then disappears. New 3D market view (Cmd+K or Settings > Tools): the last 72 five-minute bars as a liquidity landscape that slowly orbits while open and costs nothing when closed. Also includes the 6.20.1 start-up fix and clearer session-box labels. Switch the pop off with Cmd+K > Trade pop effect.",
+ "sig": "kVzSgDEZ8hqnlCotmKC1toRqcnI4SVkIxqMYh3HKhriFNV39lraP5mfTDgvQ1mfoebV8wpurirLPJk8GYCJTAw=="
 }
