@@ -1,8 +1,8 @@
 {
- "version": "6.23.0",
- "file": "lucidity-6.23.0.asar",
- "sha256": "6f14bc03693608456ca278dc4416804691474d053615873d67eac4be077e9053",
+ "version": "6.24.0",
+ "file": "lucidity-6.24.0.asar",
+ "sha256": "c5edb94003379d1c5b1f0830a2e3628ae17f7d23b679d4cab9a3dada572ff038",
  "electron": "33.0.0",
- "notes": "Safer: damaged saved data is kept and a backup offered, a small save no longer replaces a good backup, a broken update rolls itself back, and the app can no longer send data to other sites. Smoother mouse movement on Trade. Fixed: daily candle could take yesterday's prices; Library PDF export did nothing.",
- "sig": "PTvyy/qD4lFvwb010lhvpIukS+A0IR+GiHTYABzYuD4bM8hAmOp6hP1XgQjBMBrzhUO5s0WLjwox/nL4j02OAw=="
+ "notes": "A more realistic market, built from measured real prices: truer openings, wicks, calm and wild spells, and day sizes. It starts with the session that opens 4 PM ET on Dec 22. Candles before that stay the same, except coins before 2013.",
+ "sig": "vTyud0scdZLCwDzmEbgfH4KElyxYKwctF0Q6uJj3XdVsdC4q+qsORuFjsFq5cnnPOJd6IjR6bWL2bD4OAGRdCg=="
 }
