@@ -1,8 +1,8 @@
 {
- "version": "6.24.0",
- "file": "lucidity-6.24.0.asar",
- "sha256": "c5edb94003379d1c5b1f0830a2e3628ae17f7d23b679d4cab9a3dada572ff038",
+ "version": "6.25.0",
+ "file": "lucidity-6.25.0.asar",
+ "sha256": "a91df07b39ddfe4719c352aa133a0e967991f4ae91ad924af0c7f7c61ce1f5be",
  "electron": "33.0.0",
- "notes": "A more realistic market, built from measured real prices: truer openings, wicks, calm and wild spells, and day sizes. It starts with the session that opens 4 PM ET on Dec 22. Candles before that stay the same, except coins before 2013.",
- "sig": "vTyud0scdZLCwDzmEbgfH4KElyxYKwctF0Q6uJj3XdVsdC4q+qsORuFjsFq5cnnPOJd6IjR6bWL2bD4OAGRdCg=="
+ "notes": "The final market: tuned on 45 real markets and now used for your older candles too. The switch happens at launch only when you have no open trades or orders, and a safety copy is saved first (Backup & restore, Undo). Balances and P&L stay; old markers, drawings and replays may not match the new candles.",
+ "sig": "NAUiNrWeCcdf0zFpbYS43HHHkm7Q7/1Mg3Ikkj7UPt3wcTLFUcIzGEqfUEp788G//g0aHWibaISMJZbACNmUDA=="
 }
