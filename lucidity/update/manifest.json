@@ -1,8 +1,8 @@
 {
- "version": "6.25.0",
- "file": "lucidity-6.25.0.asar",
- "sha256": "a91df07b39ddfe4719c352aa133a0e967991f4ae91ad924af0c7f7c61ce1f5be",
+ "version": "6.25.1",
+ "file": "lucidity-6.25.1.asar",
+ "sha256": "f65c01b2a57bc9c92d174ad86d3692cdf34f723834f190b7eab8a2441f8b010b",
  "electron": "33.0.0",
- "notes": "The final market: tuned on 45 real markets and now used for your older candles too. The switch happens at launch only when you have no open trades or orders, and a safety copy is saved first (Backup & restore, Undo). Balances and P&L stay; old markers, drawings and replays may not match the new candles.",
- "sig": "NAUiNrWeCcdf0zFpbYS43HHHkm7Q7/1Mg3Ikkj7UPt3wcTLFUcIzGEqfUEp788G//g0aHWibaISMJZbACNmUDA=="
+ "notes": "Removed the dots on buys, sells and closed trades, and the dashed current-price line.",
+ "sig": "EuZWdPhY1qAOHWIg1KE/92X1AHdjHBN5VUaUA/TEwLcRtZYjOLzdmxbMkI8WVNYNLLtaHjFT57qOchOTvD8FDQ=="
 }
