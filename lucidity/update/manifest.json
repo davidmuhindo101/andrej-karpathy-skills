@@ -1,8 +1,8 @@
 {
- "version": "6.33.0",
- "file": "lucidity-6.33.0.asar",
- "sha256": "a3d27af5b9e8f6ade076bbbd091ad7ade4bcce15565fd40283583d173151f188",
+ "version": "6.34.0",
+ "file": "lucidity-6.34.0.asar",
+ "sha256": "bd5e9e443b6526950d97f0df78cb300478da7e62fc8228d66574f8ce48094bb9",
  "electron": "33.0.0",
- "notes": "The Office is a much bigger, more detailed Miami penthouse: a skyline where every tower stands on real streets, drifting clouds, a larger terrace, marble floors and warm light. It also opens faster.",
- "sig": "DJu9kpwFPhdmlWng8X4aOthGkeVwCu58Yi4Tqj/Ajq9nKqIsv60zKNP2eicl4nW/ljquZqt78r6hlD+ovvsyBw=="
+ "notes": "Bigger penthouse with a second floor, bar, lounge, car gallery and infinity pool. A new Stats and journal chart your cursor glides over freely. Four new themes, new icons, candle styles, D.M crest, skyline sidebar, Home banner, Calendar heat map, black Wallet card, trophies, month poster, opening bell and elevator. Lighter on every tab.",
+ "sig": "Jh75cMYa796sp7i6d/O/JUkTWYP9GEde1f77bQoo03qCzEAZSTC7uYUPcqB32UZX0xbEpBlYtDF6/q2qplTBDQ=="
 }
