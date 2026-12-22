@@ -1,8 +1,8 @@
 {
- "version": "6.25.1",
- "file": "lucidity-6.25.1.asar",
- "sha256": "f65c01b2a57bc9c92d174ad86d3692cdf34f723834f190b7eab8a2441f8b010b",
+ "version": "6.26.0",
+ "file": "lucidity-6.26.0.asar",
+ "sha256": "3704446ea269f57ce6459ca8594a55b4689c57c19de214263488f3a085b62d3b",
  "electron": "33.0.0",
- "notes": "Removed the dots on buys, sells and closed trades, and the dashed current-price line.",
- "sig": "EuZWdPhY1qAOHWIg1KE/92X1AHdjHBN5VUaUA/TEwLcRtZYjOLzdmxbMkI8WVNYNLLtaHjFT57qOchOTvD8FDQ=="
+ "notes": "New: From candle button on Trade and Replay. Click any candle and trade again from that moment.",
+ "sig": "4YIrDJRcx6X9eZFGKpNhncr8+IXtoydYc1qYcr6k66Bcgf927Yj+DhKNMO8+kdEo664PMDQJddaEh14AgxRFBg=="
 }
