@@ -1,8 +1,8 @@
 {
- "version": "6.26.0",
- "file": "lucidity-6.26.0.asar",
- "sha256": "3704446ea269f57ce6459ca8594a55b4689c57c19de214263488f3a085b62d3b",
+ "version": "6.27.0",
+ "file": "lucidity-6.27.0.asar",
+ "sha256": "e593a506f2fcbde12997986b84b7c4a66f1a9a70d009ef1f9b95be7903deb192",
  "electron": "33.0.0",
- "notes": "New: From candle button on Trade and Replay. Click any candle and trade again from that moment.",
- "sig": "4YIrDJRcx6X9eZFGKpNhncr8+IXtoydYc1qYcr6k66Bcgf927Yj+DhKNMO8+kdEo664PMDQJddaEh14AgxRFBg=="
+ "notes": "Simpler Trade boxes with a More button. Real view: entries, stops, targets and prices line up with the real candles (orders still run on the simulated market). Replay: trade real past days with fills at real prices, add your own price files (CSV), and real candles you download are kept.",
+ "sig": "rco4DllZSHibdIbkcLNyv1LOOk3qgP9f82X9Py3dczOjKk23/eniBi0puPNUZDlCXWDzZKG0WCDGxTMAr/ehDA=="
 }
