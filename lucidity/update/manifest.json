@@ -1,8 +1,8 @@
 {
- "version": "6.28.1",
- "file": "lucidity-6.28.1.asar",
- "sha256": "86125bc8b8689b9a0a4f88d93c77e7a36d462915154e6b4af5e6650c91c991c4",
+ "version": "6.28.2",
+ "file": "lucidity-6.28.2.asar",
+ "sha256": "1c2a83054fbd14868acfd1fef84227d699e2ae1b5045ea42f9b76839c9da88a4",
  "electron": "33.0.0",
- "notes": "Full screen fixed: the app's top, side and bottom bars no longer show through Replay, and every play control is reachable. The full screen Buy/Sell box is compact and the price fits. The status bar names the real price source. Trade labels: one total per candle, none on daily charts.",
- "sig": "FhDZbabnxUbemKeN7BLtzfq/ZPMzOm/xpQ2AEyXZk2dQVMxGjxjLYzHfYtH1u8CSJCNAD8u5jMrzNqpNnVs0Bw=="
+ "notes": "The thin strip at the bottom of Trade is gone and the chart uses the space. REAL or SIM is still shown beside the market name, and ? still opens the shortcuts.",
+ "sig": "Dz/WFvlTpDVRLayd2HDDsjyK1plR8lgXMgiE7ymLPv4uhGnRDsP7vaL4x5h/DPa1LkhehM2YzlMC4FmWmydlDw=="
 }
