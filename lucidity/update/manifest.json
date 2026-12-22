@@ -1,8 +1,8 @@
 {
- "version": "6.29.0",
- "file": "lucidity-6.29.0.asar",
- "sha256": "a187ffdd1d36c89521aac597d9f83816f8b4e6505cb147353ae8196bb57f0b62",
+ "version": "6.30.0",
+ "file": "lucidity-6.30.0.asar",
+ "sha256": "3c216f5f9d23d5eb998516a17dc812cd2343ecc01c1fff6613d5e9a97ff56f7c",
  "electron": "33.0.0",
- "notes": "Trade now runs on real prices, orders included. Replay can switch timeframes in the middle of a session.",
- "sig": "3Z3zUFKYLsa+MzS9KmxJmMMayLHP7KZhllLWBPCxdk+SWKGvWEEVJ3BJ1wYDCqT1ehnNKGS5WtNGnIgvjyWAAw=="
+ "notes": "Alpaca stock data: paste your free paper key in Settings and stocks and ETFs use all-exchange prices back to 2016 in Trade and Replay, with your files and Yahoo as backup.",
+ "sig": "QJGudY3zhifWif5Sa7uOVJxLKhjahJza/0eWTv7K6OekSxIN7KGmS1Nu7FN8QNBvHvRqskDIJMiN9odzX9XdBg=="
 }
