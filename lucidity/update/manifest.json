@@ -1,8 +1,8 @@
 {
- "version": "6.32.0",
- "file": "lucidity-6.32.0.asar",
- "sha256": "f3a529e771b30e410010c01410315e05524be957e922520974b2bafe9040a161",
+ "version": "6.33.0",
+ "file": "lucidity-6.33.0.asar",
+ "sha256": "a3d27af5b9e8f6ade076bbbd091ad7ade4bcce15565fd40283583d173151f188",
  "electron": "33.0.0",
- "notes": "No breaks in the candles during the day, a crosshair that stays on your cursor, exact session boxes, a new balance chart in Stats and Journal, a Miami penthouse Office, and a lighter app: the Concept Library and moving backdrops are gone.",
- "sig": "W8099fwnS1KM/1lreAUQIv7mOzjME7FZxrWOoAI+omZTtwG1Yz4f5FAwtidBaygfdrFuRDatDTPRKB73BGs9BA=="
+ "notes": "The Office is a much bigger, more detailed Miami penthouse: a skyline where every tower stands on real streets, drifting clouds, a larger terrace, marble floors and warm light. It also opens faster.",
+ "sig": "DJu9kpwFPhdmlWng8X4aOthGkeVwCu58Yi4Tqj/Ajq9nKqIsv60zKNP2eicl4nW/ljquZqt78r6hlD+ovvsyBw=="
 }
