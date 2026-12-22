@@ -1,8 +1,8 @@
 {
- "version": "6.30.0",
- "file": "lucidity-6.30.0.asar",
- "sha256": "3c216f5f9d23d5eb998516a17dc812cd2343ecc01c1fff6613d5e9a97ff56f7c",
+ "version": "6.31.0",
+ "file": "lucidity-6.31.0.asar",
+ "sha256": "243f0c505434be4ae1fb43edf948d09e72d5269a0c162da16ecd52bc3a6570a2",
  "electron": "33.0.0",
- "notes": "Alpaca stock data: paste your free paper key in Settings and stocks and ETFs use all-exchange prices back to 2016 in Trade and Replay, with your files and Yahoo as backup.",
- "sig": "QJGudY3zhifWif5Sa7uOVJxLKhjahJza/0eWTv7K6OekSxIN7KGmS1Nu7FN8QNBvHvRqskDIJMiN9odzX9XdBg=="
+ "notes": "Stocks now run on live prices in Trade with your Alpaca key. Bitcoin and Ether are live from Coinbase, with 1-minute history back to 2016. Replay has 29 days of 1-minute futures candles instead of 7.",
+ "sig": "Gr6YnAxoQIXFW+uey/CGzBMNulHx6lPHp2KVKVHPqPmplQ5NMwFECKvhNBRKMvUqcsYVKqRWQjdY5BcL/5ioAw=="
 }
