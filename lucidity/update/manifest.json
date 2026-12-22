@@ -1,8 +1,8 @@
 {
- "version": "6.28.2",
- "file": "lucidity-6.28.2.asar",
- "sha256": "1c2a83054fbd14868acfd1fef84227d699e2ae1b5045ea42f9b76839c9da88a4",
+ "version": "6.29.0",
+ "file": "lucidity-6.29.0.asar",
+ "sha256": "a187ffdd1d36c89521aac597d9f83816f8b4e6505cb147353ae8196bb57f0b62",
  "electron": "33.0.0",
- "notes": "The thin strip at the bottom of Trade is gone and the chart uses the space. REAL or SIM is still shown beside the market name, and ? still opens the shortcuts.",
- "sig": "Dz/WFvlTpDVRLayd2HDDsjyK1plR8lgXMgiE7ymLPv4uhGnRDsP7vaL4x5h/DPa1LkhehM2YzlMC4FmWmydlDw=="
+ "notes": "Trade now runs on real prices, orders included. Replay can switch timeframes in the middle of a session.",
+ "sig": "3Z3zUFKYLsa+MzS9KmxJmMMayLHP7KZhllLWBPCxdk+SWKGvWEEVJ3BJ1wYDCqT1ehnNKGS5WtNGnIgvjyWAAw=="
 }
