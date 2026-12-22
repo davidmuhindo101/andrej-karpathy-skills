@@ -1,8 +1,8 @@
 {
- "version": "6.31.0",
- "file": "lucidity-6.31.0.asar",
- "sha256": "243f0c505434be4ae1fb43edf948d09e72d5269a0c162da16ecd52bc3a6570a2",
+ "version": "6.32.0",
+ "file": "lucidity-6.32.0.asar",
+ "sha256": "f3a529e771b30e410010c01410315e05524be957e922520974b2bafe9040a161",
  "electron": "33.0.0",
- "notes": "Stocks now run on live prices in Trade with your Alpaca key. Bitcoin and Ether are live from Coinbase, with 1-minute history back to 2016. Replay has 29 days of 1-minute futures candles instead of 7.",
- "sig": "Gr6YnAxoQIXFW+uey/CGzBMNulHx6lPHp2KVKVHPqPmplQ5NMwFECKvhNBRKMvUqcsYVKqRWQjdY5BcL/5ioAw=="
+ "notes": "No breaks in the candles during the day, a crosshair that stays on your cursor, exact session boxes, a new balance chart in Stats and Journal, a Miami penthouse Office, and a lighter app: the Concept Library and moving backdrops are gone.",
+ "sig": "W8099fwnS1KM/1lreAUQIv7mOzjME7FZxrWOoAI+omZTtwG1Yz4f5FAwtidBaygfdrFuRDatDTPRKB73BGs9BA=="
 }
