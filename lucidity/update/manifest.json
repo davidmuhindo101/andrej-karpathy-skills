@@ -1,8 +1,8 @@
 {
- "version": "6.39.0",
- "file": "lucidity-6.39.0.asar",
- "sha256": "bc45a61fc7f74ad1dc9adee61618b7b63c93424256dc91e2af222539265d5156",
+ "version": "6.39.1",
+ "file": "lucidity-6.39.1.asar",
+ "sha256": "b70028851a26bd3802630117996351fd47f927f0905aaff679bc0472838b4bc4",
  "electron": "33.0.0",
- "notes": "The Office is now a giant penthouse: ten rooms, a second level, a huge infinity pool, a roof terrace and a nine-car garage, with new skies and skylines in all four cities. Your old room is kept under Layouts.",
- "sig": "gPS3eT9JZ6lbyFtDQUA5enUF8srnJYUC59HneAUdZZ+4i09teXtRn+lJK7mxHxwxwWCiJE9BpqvjkF//j/8HCg=="
+ "notes": "The building under the penthouse is now as wide as the penthouse itself.",
+ "sig": "OgrlCERHaX//xmpn3Y/yUBZqlI5lLGpcbbJyoD2ijazT5jSbVtMyh9t2crrycc6m2F2jE6iREIOuotVK4vyVBg=="
 }
