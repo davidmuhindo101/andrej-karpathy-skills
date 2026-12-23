@@ -1,8 +1,8 @@
 {
- "version": "6.40.0",
- "file": "lucidity-6.40.0.asar",
- "sha256": "44fd5e8d007dcbb0eead3b9dab6ad6db989c92c80e3ca528171933f0679c2e12",
+ "version": "6.40.1",
+ "file": "lucidity-6.40.1.asar",
+ "sha256": "ac788ed6c2df03474ea2b10aa1b29a9839056bc5c8c3fe8376eeed38cdb715f0",
  "electron": "33.0.0",
- "notes": "Real history on Trade is fixed: true weekly and monthly candles, 2-hour and 4-hour candles that start with the market, false wicks removed, and futures that scroll back as far as Yahoo allows.",
- "sig": "bWfoWEQbF12Y4y0f4RDShuMeT5SN3J6hL80w68ghMiqgukyzKNzKW1BDRgBe4jbeVVTagMdtt9crkl1re+3XCg=="
+ "notes": "Stocks and other charts load on the first click, in Trade and Replay.",
+ "sig": "7kA3R1xlfofFXMa5r/deQmpfxjmg6Oivhotze4hUsxRzgWKnOsX9R+zPCDyZIYnoyLc1A3FBV0kw6fiFr+yNCQ=="
 }
