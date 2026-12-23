@@ -1,8 +1,8 @@
 {
- "version": "6.38.0",
- "file": "lucidity-6.38.0.asar",
- "sha256": "4d663e425c1c47ffa74a0095e074abcb141363a308ab7f7c7be6a85dda554f79",
+ "version": "6.39.0",
+ "file": "lucidity-6.39.0.asar",
+ "sha256": "bc45a61fc7f74ad1dc9adee61618b7b63c93424256dc91e2af222539265d5156",
  "electron": "33.0.0",
- "notes": "Design polish: up and down candles are always easy to tell apart, a calmer chart where only the zones nearest price are named, Home and Markets match the other tabs, and a before-and-after slider for every journal trade.",
- "sig": "Qyy8v7ItNUkjKmOzonmSyjvuJOd2VPzzVbr68262ouwOFjMCLHlD/VIk8J6likJcLaz7pnaabJ5YKmbRLFmXCQ=="
+ "notes": "The Office is now a giant penthouse: ten rooms, a second level, a huge infinity pool, a roof terrace and a nine-car garage, with new skies and skylines in all four cities. Your old room is kept under Layouts.",
+ "sig": "gPS3eT9JZ6lbyFtDQUA5enUF8srnJYUC59HneAUdZZ+4i09teXtRn+lJK7mxHxwxwWCiJE9BpqvjkF//j/8HCg=="
 }
