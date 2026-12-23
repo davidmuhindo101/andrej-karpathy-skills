@@ -1,8 +1,8 @@
 {
- "version": "6.34.0",
- "file": "lucidity-6.34.0.asar",
- "sha256": "bd5e9e443b6526950d97f0df78cb300478da7e62fc8228d66574f8ce48094bb9",
+ "version": "6.34.1",
+ "file": "lucidity-6.34.1.asar",
+ "sha256": "8a50bb841dd924bd328aa86e047d91c0c1cd0f2b54c6a9443c835159108a100b",
  "electron": "33.0.0",
- "notes": "Bigger penthouse with a second floor, bar, lounge, car gallery and infinity pool. A new Stats and journal chart your cursor glides over freely. Four new themes, new icons, candle styles, D.M crest, skyline sidebar, Home banner, Calendar heat map, black Wallet card, trophies, month poster, opening bell and elevator. Lighter on every tab.",
- "sig": "Jh75cMYa796sp7i6d/O/JUkTWYP9GEde1f77bQoo03qCzEAZSTC7uYUPcqB32UZX0xbEpBlYtDF6/q2qplTBDQ=="
+ "notes": "The D.M crest is off the sidebar, and the city on Home fades softly into the page.",
+ "sig": "Ts6fk79IQy7oWfjctC26iT9bmeVfYfqUKhKgZM2Zjo9WHFy47+4Sac6bhUp8wRhh/C/2iScES9rdrAJ97vdwDw=="
 }
