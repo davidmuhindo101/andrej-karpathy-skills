@@ -1,8 +1,8 @@
 {
- "version": "6.35.0",
- "file": "lucidity-6.35.0.asar",
- "sha256": "e6048ab507ceaab2d73b76f5f227628488efcb639328bd2ec50b34250d72978b",
+ "version": "6.35.1",
+ "file": "lucidity-6.35.1.asar",
+ "sha256": "7716d1eca1cef221b2515201d6ea9e249a485590c1f014d343480bffed087eca",
  "electron": "33.0.0",
- "notes": "Highs and lows for the day, Asia, London, New York and last week in Trade and Replay, equal highs and lows, sweep alerts, more accurate indicators and drawings, a simple Settings page and calmer tabs",
- "sig": "4FO3Q/O9FumzB07luhkiwegsDrCJ7UmCATx50eydkaFaKG4RImWhe1+zoa+wsL01HBBhssDJ6wOBBW20Jc8ODA=="
+ "notes": "No start-up animation: Lucidity opens straight on its first screen. The Office garage is redrawn: solid, detailed cars under real hanging lights, with matching shadows and reflections.",
+ "sig": "t7N5qi4OSV/TlsIKjt0Mwzju507HlO5v3NDtVEsARMVcArUr1AdxFybLBXWCU+q2Npp8Cpkx7++bJQPFayrMBQ=="
 }
