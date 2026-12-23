@@ -1,8 +1,8 @@
 {
- "version": "6.35.1",
- "file": "lucidity-6.35.1.asar",
- "sha256": "7716d1eca1cef221b2515201d6ea9e249a485590c1f014d343480bffed087eca",
+ "version": "6.36.0",
+ "file": "lucidity-6.36.0.asar",
+ "sha256": "73c99bdcf136192e373ace15f6f852cac14e2e5ffc7ae1aec75102e0c620d2a4",
  "electron": "33.0.0",
- "notes": "No start-up animation: Lucidity opens straight on its first screen. The Office garage is redrawn: solid, detailed cars under real hanging lights, with matching shadows and reflections.",
- "sig": "t7N5qi4OSV/TlsIKjt0Mwzju507HlO5v3NDtVEsARMVcArUr1AdxFybLBXWCU+q2Npp8Cpkx7++bJQPFayrMBQ=="
+ "notes": "Your Office now looks out over Miami, New York, Dubai or Tokyo, drawn at twice the detail. Walk up to the bar and lounge, take the lift down to the cars. Press H on Trade for focus mode: chart, order buttons, drawings and indicators only.",
+ "sig": "eXmWQbs0F8cuviRWWKZtCFH+qI4se69HfE8+whFrA/h0tNCfNi6rbGoV1J7ylEQQxkkXHlaO6C85Or0r0H1bCA=="
 }
