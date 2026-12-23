@@ -1,8 +1,8 @@
 {
- "version": "6.37.1",
- "file": "lucidity-6.37.1.asar",
- "sha256": "d65fde5c2a15b20bcfea3f998fdae1d195a26d473c9c1ba9df0d966794f9f0b4",
+ "version": "6.38.0",
+ "file": "lucidity-6.38.0.asar",
+ "sha256": "4d663e425c1c47ffa74a0095e074abcb141363a308ab7f7c7be6a85dda554f79",
  "electron": "33.0.0",
- "notes": "Cleaner zoomed-out chart: the dots inside the session boxes are gone, session names fit their box, and ghost stop and target labels no longer overlap.",
- "sig": "Afrg/DAPVHNTGWhiAbmruKe9PRymFw2a4qkvZkY3HpL36+f23wbKLbjWjUK4mDSRPluBMGNd31TS1lNRIZtYDg=="
+ "notes": "Design polish: up and down candles are always easy to tell apart, a calmer chart where only the zones nearest price are named, Home and Markets match the other tabs, and a before-and-after slider for every journal trade.",
+ "sig": "Qyy8v7ItNUkjKmOzonmSyjvuJOd2VPzzVbr68262ouwOFjMCLHlD/VIk8J6likJcLaz7pnaabJ5YKmbRLFmXCQ=="
 }
