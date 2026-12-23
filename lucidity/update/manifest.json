@@ -1,8 +1,8 @@
 {
- "version": "6.37.0",
- "file": "lucidity-6.37.0.asar",
- "sha256": "7dafaebf393937c237c3f04696b24154a4fc5aa8af4121e053ff450de43b38fe",
+ "version": "6.37.1",
+ "file": "lucidity-6.37.1.asar",
+ "sha256": "d65fde5c2a15b20bcfea3f998fdae1d195a26d473c9c1ba9df0d966794f9f0b4",
  "electron": "33.0.0",
- "notes": "Your 13 picks: smart journal search, candles that melt and fold between charts, a day page in the calendar, charts on hover, a waking skyline, golden hour and after-midnight views in the Office, and a rolling price. Extra: Daily rep, one mystery day a day.",
- "sig": "Ap3k2Qtb9WWaJTIElwTbixMQUV7SYG4nbCZjiEWyFPU5KYly/2ZiMWjO3lxrSAaxkzuu/xkY6qDl0cjJ5JQ3BQ=="
+ "notes": "Cleaner zoomed-out chart: the dots inside the session boxes are gone, session names fit their box, and ghost stop and target labels no longer overlap.",
+ "sig": "Afrg/DAPVHNTGWhiAbmruKe9PRymFw2a4qkvZkY3HpL36+f23wbKLbjWjUK4mDSRPluBMGNd31TS1lNRIZtYDg=="
 }
