@@ -1,8 +1,8 @@
 {
- "version": "6.40.2",
- "file": "lucidity-6.40.2.asar",
- "sha256": "479570cc6981199c6331b7c43e84ce37c9cd072e9648c035c91b9da57dfa199d",
+ "version": "6.40.3",
+ "file": "lucidity-6.40.3.asar",
+ "sha256": "f0b2215e06546b9ce410036e6cbae8ebf238561e523f76af9a530ff1f9b6b5e7",
  "electron": "33.0.0",
- "notes": "The crosshair on Trade is lighter: background work waits while you move the mouse.",
- "sig": "/FOVpNxFSplkdT3euKlSrpUtsPEBdF6mBu67mAUnbZLYcsuTGv4DEBsdCwwfKUGvJk8J6JVMua2PZEGhZEtNDQ=="
+ "notes": "The pointer on the chart is now your Mac's own, so it follows your hand with no delay.",
+ "sig": "ERlyWQ9XU9OzI6zt0x3EuqCTfjzofpscELtHhjYXneLkBKokbzm8Dl/72fLwVwD9iOmEni30DlELpwtDlU6fBQ=="
 }
