@@ -1,8 +1,8 @@
 {
- "version": "6.41.2",
- "file": "lucidity-6.41.2.asar",
- "sha256": "ffe4b399b37bcd92d67652c10964d1f58ff8696f9057d34b86b82368de3e53e1",
+ "version": "6.42.0",
+ "file": "lucidity-6.42.0.asar",
+ "sha256": "ac09d251d44274bc067252f737192d317792e297abe01f77813dcbf6f37f4def",
  "electron": "33.0.0",
- "notes": "Settings: every topic opens its settings and lists its sections, and search lists the settings themselves and takes you straight to the one you pick.",
- "sig": "Ie7Pn9F4pxwbqJeC3nSpkcqepKWSdHMJKk382/4S4PrszgbABsfU1AwKw8eUp02PjpP1MccJecL+cB+71E9LDQ=="
+ "notes": "Terminal mode for Trade: three or four stocks stacked on one time axis, a command line, and a Finviz-style screener of every market. Flatter, squarer panels. A More button for chart tools that did not fit.",
+ "sig": "FZknwG/cjC7JpVGCxewDoW5Nyr5jV7i5QcnPzVHfyZQrSyYe9VulJDIn1/KLO3swxY4DGxAH+8eJ2sMU8xi3BA=="
 }
