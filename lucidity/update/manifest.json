@@ -1,8 +1,8 @@
 {
- "version": "7.0.0",
- "file": "lucidity-7.0.0.asar",
- "sha256": "b2e3a655d35e8cbce70c39909259916185ff5cb467e4d2f422979df3c1ad73b4",
+ "version": "7.0.1",
+ "file": "lucidity-7.0.1.asar",
+ "sha256": "daa1af412eabceafcca405ba9c6a2fd82056423de18235b4d6f7eb91ec7372c9",
  "electron": "33.0.0",
- "notes": "Restoration: every tab rebuilt from the 6.41.2 look. Real depth of market for Bitcoin and Ether with pulled orders, new Terminal, drawings, indicators, icons, order ticket, Home, Replay, Stats and more. Futures prices no longer freeze when Yahoo stops sending candles.",
- "sig": "oh+DHCZ7kAR6eTFp/oJGtUlEhnvYo7OoyWs1Dv0bOUVzp1cKFwUEPE3gt9egZTWd9mVIw7tgpmgcLzXOzUIjCA=="
+ "notes": "With several charts on screen, drag an indicator by its name onto another chart, or right-click it and pick Move to. Each chart now keeps its own indicators.",
+ "sig": "yWxhg0GEEGV77P6lcXu40qsOUoIrgS/l4wye/JEhVT/nWpybolZq7QYj5PgzuoMDRaSMEaJtVIxpbjXxBKEMDg=="
 }
