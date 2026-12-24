@@ -1,8 +1,8 @@
 {
- "version": "6.40.3",
- "file": "lucidity-6.40.3.asar",
- "sha256": "f0b2215e06546b9ce410036e6cbae8ebf238561e523f76af9a530ff1f9b6b5e7",
+ "version": "6.41.0",
+ "file": "lucidity-6.41.0.asar",
+ "sha256": "55df54c8928e1f6f644cbe96e282aff2ef57248de66ca9a0a13244cfdbfbb06b",
  "electron": "33.0.0",
- "notes": "The pointer on the chart is now your Mac's own, so it follows your hand with no delay.",
- "sig": "ERlyWQ9XU9OzI6zt0x3EuqCTfjzofpscELtHhjYXneLkBKokbzm8Dl/72fLwVwD9iOmEni30DlELpwtDlU6fBQ=="
+ "notes": "Settings > Everyday > Background colour: pick any colour, or type one and Lucidity uses the closest match.",
+ "sig": "BCw530DM8oM8InMM2QzjZbS8kYxVmZEGyCNdECZw8OPG1O+a+CbmqU8eEfThLd7rmn/OzDfoimfzSltabImoDA=="
 }
