@@ -1,8 +1,8 @@
 {
- "version": "6.42.0",
- "file": "lucidity-6.42.0.asar",
- "sha256": "ac09d251d44274bc067252f737192d317792e297abe01f77813dcbf6f37f4def",
+ "version": "7.0.0",
+ "file": "lucidity-7.0.0.asar",
+ "sha256": "b2e3a655d35e8cbce70c39909259916185ff5cb467e4d2f422979df3c1ad73b4",
  "electron": "33.0.0",
- "notes": "Terminal mode for Trade: three or four stocks stacked on one time axis, a command line, and a Finviz-style screener of every market. Flatter, squarer panels. A More button for chart tools that did not fit.",
- "sig": "FZknwG/cjC7JpVGCxewDoW5Nyr5jV7i5QcnPzVHfyZQrSyYe9VulJDIn1/KLO3swxY4DGxAH+8eJ2sMU8xi3BA=="
+ "notes": "Restoration: every tab rebuilt from the 6.41.2 look. Real depth of market for Bitcoin and Ether with pulled orders, new Terminal, drawings, indicators, icons, order ticket, Home, Replay, Stats and more. Futures prices no longer freeze when Yahoo stops sending candles.",
+ "sig": "oh+DHCZ7kAR6eTFp/oJGtUlEhnvYo7OoyWs1Dv0bOUVzp1cKFwUEPE3gt9egZTWd9mVIw7tgpmgcLzXOzUIjCA=="
 }
