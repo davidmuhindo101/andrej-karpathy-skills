@@ -1,8 +1,8 @@
 {
- "version": "6.41.1",
- "file": "lucidity-6.41.1.asar",
- "sha256": "26abda3cae3cadff905085b69b0a715a4fa2c3c741b4694595afa9c68c510343",
+ "version": "6.41.2",
+ "file": "lucidity-6.41.2.asar",
+ "sha256": "ffe4b399b37bcd92d67652c10964d1f58ff8696f9057d34b86b82368de3e53e1",
  "electron": "33.0.0",
- "notes": "The background colour now changes only the Trade and Replay charts.",
- "sig": "u5UoQGxkDvwfqRIQYYFQC/47lfEf4HdQ01Usv3SfkImbute/XaomgAhQcbOB4z7h9NH+/gdBbHS2eaVuVlcNBQ=="
+ "notes": "Settings: every topic opens its settings and lists its sections, and search lists the settings themselves and takes you straight to the one you pick.",
+ "sig": "Ie7Pn9F4pxwbqJeC3nSpkcqepKWSdHMJKk382/4S4PrszgbABsfU1AwKw8eUp02PjpP1MccJecL+cB+71E9LDQ=="
 }
