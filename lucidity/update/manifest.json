@@ -1,8 +1,8 @@
 {
- "version": "7.0.2",
- "file": "lucidity-7.0.2.asar",
- "sha256": "71616c46317f2a1f4e455fb74c29e4a12085ebe7728a1462809403b4ab2a13e4",
+ "version": "7.0.3",
+ "file": "lucidity-7.0.3.asar",
+ "sha256": "403eb66733cd9b97732b14a9f47ec5384d88dc2a46fdc287c3fc8531c4e234c8",
  "electron": "33.0.0",
- "notes": "With several charts on screen, drag a drawing onto another market's chart, or right-click it and pick Move to. Hold Option while dragging to leave a copy.",
- "sig": "O2g1gR3LVvdc0qaU1VDwoiCOOEuNyS6fMJE+8dm2qkbR88+oe0udqV8rfCWh+N+Htgx+QDjEfw3xBSnqzT4aCQ=="
+ "notes": "Candles no longer disappear when you click another ticker, and small charts fill in faster.",
+ "sig": "70qqJBsYk5sGgr74Ttq8xttXdHzHlfZDuOCPCsl9LTP6MCPjiNJMfEwFdsmo0xkh9Tm13lvpaHNtMbeDMiELAA=="
 }
