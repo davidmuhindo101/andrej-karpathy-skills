@@ -1,8 +1,8 @@
 {
- "version": "7.0.5",
- "file": "lucidity-7.0.5.asar",
- "sha256": "254a3930c1fb20139a132d6fd95467d0bb11960241b1b88d42ca9b6c0388e347",
+ "version": "7.0.6",
+ "file": "lucidity-7.0.6.asar",
+ "sha256": "38b74086110178e7ed7bb3a85370a5fb4a44ab1f4db668b30493baae59d5a232",
  "electron": "33.0.0",
- "notes": "Clearer account charts with SPY drawn all the way to now, and every indicator, box and line tells you what it is when you rest on it or right-click it.",
- "sig": "i5o4eScOnyZsJWIX5079Rn4xmysECO3AiLKxfl9Pt/ivS1YPkyUguUmDiI9WVEYbUyS7djiMkIaPjZJh3/poDg=="
+ "notes": "Indicators say what they are in plain words on the chart, with small pictures in the explanations. Full settings for every indicator, box, line and drawing: double-click it.",
+ "sig": "wSBLC/XUMObz7bMJJJiWavqkybjylYLID+XHx08eovpxlJRGmWyRlTNeHxawDSyHu+CpjHdUhAVVOljDqbXjBA=="
 }
