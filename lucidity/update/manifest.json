@@ -1,8 +1,8 @@
 {
- "version": "7.0.7",
- "file": "lucidity-7.0.7.asar",
- "sha256": "9c0fdf23d7ba04360bd38b043e35376091f17e2a16002c46603096ccf92debed",
+ "version": "7.1.0",
+ "file": "lucidity-7.1.0.asar",
+ "sha256": "a719f9b6a9c6b2370740a3cc69895e6cf25ac7e7640f96ddca91c3a97ec9ebdb",
  "electron": "33.0.0",
- "notes": "Trade stays quicker with lots of drawings and indicators on. Futures and stocks now close early on half days and shut on holidays. A stop on the wrong side of the price no longer fills at a price that never traded. Stats shows the habits that cost you money and your odds of passing the evaluation.",
- "sig": "ACRNfVdrwk+zU2uuGxhB44USCOIZnIXsZh+NGZyD7kTou1+flUCu8RFysJtX8Am33oOdyZ+Ed4tgn4neIieuCw=="
+ "notes": "Before-you-trade card, checklist lock, Swing screener, size calculator, saved charts, trade import and export, planned against realized",
+ "sig": "3B7jzGlEwYViNMQaO4TBAQfgnuoNLRwLAfOqbbuO8kJ0sF0YJ5rwzLNhVGyCcLUb3pJN8916PqGk1MXq4FvnBg=="
 }
