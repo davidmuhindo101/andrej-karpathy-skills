@@ -1,8 +1,8 @@
 {
- "version": "7.0.4",
- "file": "lucidity-7.0.4.asar",
- "sha256": "727ae809f17aaf21c6f6d2dd4faceade355578959933c5b4d6597aede0926cb3",
+ "version": "7.0.5",
+ "file": "lucidity-7.0.5.asar",
+ "sha256": "254a3930c1fb20139a132d6fd95467d0bb11960241b1b88d42ca9b6c0388e347",
  "electron": "33.0.0",
- "notes": "Long and short boxes are calm: labels only on the one you click, shorter on small boxes, and the right width on every timeframe.",
- "sig": "nS+jB+4BIn3U66UeWCP/3e3jGKkBLJ9SIU5JyKGE1lsmSvzp/q3ZPe80Fziw6g9iJHIiLiAH+Vz+1VcmflEVDQ=="
+ "notes": "Clearer account charts with SPY drawn all the way to now, and every indicator, box and line tells you what it is when you rest on it or right-click it.",
+ "sig": "i5o4eScOnyZsJWIX5079Rn4xmysECO3AiLKxfl9Pt/ivS1YPkyUguUmDiI9WVEYbUyS7djiMkIaPjZJh3/poDg=="
 }
