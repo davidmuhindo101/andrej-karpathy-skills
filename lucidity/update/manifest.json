@@ -1,8 +1,8 @@
 {
- "version": "7.1.0",
- "file": "lucidity-7.1.0.asar",
- "sha256": "a719f9b6a9c6b2370740a3cc69895e6cf25ac7e7640f96ddca91c3a97ec9ebdb",
+ "version": "7.2.0",
+ "file": "lucidity-7.2.0.asar",
+ "sha256": "f85bc56cdb8a97278096d16a67f645a34059e945f5398c1099e08805d29df31e",
  "electron": "33.0.0",
- "notes": "Before-you-trade card, checklist lock, Swing screener, size calculator, saved charts, trade import and export, planned against realized",
- "sig": "3B7jzGlEwYViNMQaO4TBAQfgnuoNLRwLAfOqbbuO8kJ0sF0YJ5rwzLNhVGyCcLUb3pJN8916PqGk1MXq4FvnBg=="
+ "notes": "Replay and Strategy Lab run on real candles on every timeframe. Futures candles are kept for good, so history grows. Headlines arrive within about a minute. Exact prices on gold, oil, the euro and stocks.",
+ "sig": "iCl+IR82IGnL4rUUlsSJLxkcBfwLQkGRe2D3Rl9zQqG7+UkrgxD1y7EmWqRSyuNihDNybUyPRd+baH2++evMCg=="
 }
