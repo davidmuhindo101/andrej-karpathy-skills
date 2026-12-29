@@ -1,8 +1,8 @@
 {
- "version": "7.2.0",
- "file": "lucidity-7.2.0.asar",
- "sha256": "f85bc56cdb8a97278096d16a67f645a34059e945f5398c1099e08805d29df31e",
+ "version": "7.3.0",
+ "file": "lucidity-7.3.0.asar",
+ "sha256": "f0521e8ef0bfccbecf19f70c358aae909dceda36930969ec66b0631860a02c67",
  "electron": "33.0.0",
- "notes": "Replay and Strategy Lab run on real candles on every timeframe. Futures candles are kept for good, so history grows. Headlines arrive within about a minute. Exact prices on gold, oil, the euro and stocks.",
- "sig": "iCl+IR82IGnL4rUUlsSJLxkcBfwLQkGRe2D3Rl9zQqG7+UkrgxD1y7EmWqRSyuNihDNybUyPRd+baH2++evMCg=="
+ "notes": "Rivals: 8 computer traders on the same real markets, and your own strategies can join. Games on hidden real charts: Daily Five, Survival, Mystery Year. Type orders in the search bar. Ticker file and look-alikes. Market race. Lucidity now opens and works without internet. Fixes: month changes never mix real and simulated prices, Replay skips holidays, Strategy Lab starts on real data.",
+ "sig": "rWWIBY0jxcoZFGnOsFuIMinfpjhXYFqHUqBYgJz2uEjRTUUnRlS+3H9bJq7+v1rKTHVgllKl94kzJz9PDXLrDA=="
 }
